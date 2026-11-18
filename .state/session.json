@@ -1,9 +1,11 @@
 {
   "schema": 1,
   "project": "saas-identity-platform-shared",
-  "current_task": "2026-09-19 family-leftovers wave 收口（Task 6）：--all 三轮未获绿（全部环境注入类红），待带 canonical env 复跑归位",
-  "last_session_at": "2026-09-19",
+  "current_task": "2026-11-18 seed manifest 计数修复：sys_menu 41→42 补 dfd7f09 REQ-2026-042 T1 洗链实面（3e5ad11），双门全绿",
+  "last_session_at": "2026-11-18",
   "done": [
+    "2026-11-18: seeds/manifest.json sys_menu count 41→42 + note 溯源（dfd7f09 洗链 42 行漏 bump manifest，seed 三方对齐门红在库）；种子行零改动；3e5ad11 已提交；saas-shared+saas-nextjs 双门 EXIT=0",
+    "2026-09-19 family-leftovers wave 收口（Task 6）：--all 三轮未获绿（全部环境注入类红），待带 canonical env 复跑归位",
     "Round 4-5：文档基线补齐（REQ-2026-023 审计/REQ-2026-024 切租户+邀请/REQ-2026-025 菜单结构 3 个新 REQ；docs/design/ 下 5 个设计 doc 含 flow-function-map.md canonical for orphan_whitelist）",
     "Round 6：function-tree.md 硬规则 §5 新增「改状态前先读 TSP routes + SQL migrations」防下次集体 stale",
     "Round 7-8：68 行「（说明待补」→ TSP 真源描述补全（含跨多轮 sha-binding 续批 M00.M03→M04.M09→M09.F02 兜底）",
@@ -32,7 +34,7 @@
     "不要再 `_alignment.py` 的 sha-binding 行为里赌「单 Edit 不会破 token」——只有并行批能扛一次 hash，多批必破",
     "seed-db.test 跟随 DATABASE_URL：连 lab_test 必红（缺 saas 表）——别再把这当仓红"
   ],
-  "last_gate_passed_at": "2026-09-07T22:30+08:00 (saas-shared: L0/L0.no_fallback/L0.5/L1/L3/L4/L5 全绿, 100 项, 软告警 96)",
+  "last_gate_passed_at": "2026-11-18T22:45:00 (saas-shared+nextjs 双门 EXIT=0; seed 三方对齐 42/42/42 归位)",
   "active_branch": "master",
   "ahead_of_origin": "0",
   "last_session_summary": "R1 缺 PG_* fail-fast（L4.db.idempotent exit 2）；R2/R3 L4 测试 FAIL=seed-db.test.ts:39 跟随 DATABASE_URL 连 lab_test 缺 saas 表。非本仓代码红；本轮未单独带 saas_test 复跑"
