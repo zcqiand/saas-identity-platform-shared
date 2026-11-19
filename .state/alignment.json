@@ -3,13 +3,16 @@
   "project": "saas-identity-platform-shared",
   "functions": {
     "modules": 3,
-    "features": 13,
-    "items": 54
+    "features": 14,
+    "items": 55
   },
   "warnings_total": 44,
   "warnings": {
     "已上线但无设计映射": [
-      "M01.F04.I03"
+      "M00.F04.I02",
+      "M01.F01.I01",
+      "M01.F04.I03",
+      "M01.F05.I01"
     ],
     "已上线但无测试引用": [
       "M00.F01.I03",
@@ -38,9 +41,11 @@
       "M00.F03.I03",
       "M00.F03.I04",
       "M00.F03.I05",
+      "M00.F04.I02",
       "M00.F04.I03",
       "M00.F04.I04",
       "M01.F04.I03",
+      "M01.F05.I01",
       "M04.F01.I01",
       "M04.F01.I02",
       "M04.F01.I03",
@@ -52,15 +57,6 @@
       "M04.F04.I03",
       "M04.F04.I04",
       "M04.F04.I05"
-    ],
-    "开发中但无需求文档引用": [
-      "M00.F04.I02",
-      "M01.F01.I01",
-      "M01.F03.I01"
-    ],
-    "开发中但代码里无 UI 入口(用户还点不到)": [
-      "M01.F01.I01",
-      "M01.F03.I01"
     ]
   },
   "unreachable_shipped": [],
@@ -141,8 +137,10 @@
         "docs\\design\\user-model.md"
       ],
       "tests": [
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:995 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:1021 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:2597 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1104 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1324 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write.test.ts:987 (path)"
       ],
@@ -160,8 +158,10 @@
         "docs\\design\\user-model.md"
       ],
       "tests": [
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:995 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:1021 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:2597 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1104 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1324 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write.test.ts:987 (path)"
       ],
@@ -341,7 +341,7 @@
     },
     "M00.F04.I02": {
       "name": "角色已授权菜单查询",
-      "status": "开发中",
+      "status": "已上线",
       "type": "接口",
       "requirements": [],
       "flows": [],
@@ -457,7 +457,7 @@
     },
     "M01.F01.I01": {
       "name": "当前用户 whoami",
-      "status": "开发中",
+      "status": "已上线",
       "type": "查询",
       "requirements": [],
       "flows": [
@@ -488,7 +488,7 @@
     },
     "M01.F03.I01": {
       "name": "列出我的租户成员关系",
-      "status": "开发中",
+      "status": "已上线",
       "type": "查询",
       "requirements": [],
       "flows": [
@@ -606,6 +606,19 @@
       "flows": [],
       "designs": [],
       "tests": [],
+      "entry": []
+    },
+    "M01.F05.I01": {
+      "name": "用户列表（平台级）",
+      "status": "已上线",
+      "type": "查询",
+      "requirements": [],
+      "flows": [],
+      "designs": [],
+      "tests": [
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:1079 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:151 (path)"
+      ],
       "entry": []
     },
     "M04.F01.I01": {

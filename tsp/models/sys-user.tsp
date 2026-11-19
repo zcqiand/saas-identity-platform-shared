@@ -41,11 +41,13 @@ model CreateSysUserRequest {
   username: string;
 
   // 5.59 D-2 人裁 2026-09-20：双边收紧 —— min8 是真实业务约束（密码强度），
-  // max256 与同模型 username 装饰器风格成对（min+maxLength 成对出现），
-  // 且与消费仓 nextjs BFF 既有 zod min(8).max(256) 一致。
+  // max256 与同模型 username 装饰器风格成对（min+maxLength 成对出现）。
+  // 2026-11-05 人裁：改 optional —— 「重建即复用」语义（同日）下命中既有 sys_user
+  // 的调用只建成员关系不建用户，无密码可传；**创建新用户时仍必填**（后端校验：
+  // 无命中且缺 password → 400）。真实新用户创建走本 body + password。
   @minLength(8)
   @maxLength(256)
-  password: string;
+  password?: string;
 
   @format("email") email?: string;
 

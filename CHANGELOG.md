@@ -5,6 +5,16 @@
 
 ## [Unreleased]
 
+- feat(contract): **REQ-2026-038 平台用户管理补登契约仓**——`GET /admin/users`
+  （admin-users.tsp，2026-11-05 人裁 AskUserQuestion 获批）+ main.tsp import +
+  SysUser.password 改 optional（2026-11-05 人裁：「重建即复用」语义下命中既有用户
+  无密码可传，创建新用户仍必填，后端缺密码 400）+ function-tree M01.F05 平台用户
+  管理（M01.F05.I01 用户列表（平台级），REQ-2026-038 2026-11-07 人裁新增）+ 既有
+  开发中→已上线 GA 翻转（M00/M01/M04 模块与功能行）+ openapi 产物再 emit。本批
+  收口 L5.inventory 红：tsp op 补 fn-ID 绑定注释 `// M01.F05.I01 用户列表（平台级）`
+  （先例 tenant-members.tsp M01.F02.I01）。消费仓零同步（注释不进 openapi 产物；
+  nextjs 消费侧批 18 已落地）。兄弟仓同步清单：无。
+
 - chore(seeds): **REQ-2026-042 T1 基础数据菜单洗链**（dfd7f09）——sys_menu 基础数据组九项
   重排（型号/规格/等级/牌号/报告名称/样品界面/参数界面/计算方法/技术要求）+ 新增样品界面
   028 行（path=specimen-interfaces，sortOrder=6）+ 计算方法 path 旧→新路由对齐

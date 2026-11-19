@@ -16,6 +16,7 @@ import "./tsp/models/sys-role-menu.tsp";
 // Routes
 import "./tsp/routes/sessions.tsp";
 import "./tsp/routes/admin-tenants.tsp";
+import "./tsp/routes/admin-users.tsp";
 import "./tsp/routes/me.tsp";
 import "./tsp/routes/tenant-members.tsp";
 import "./tsp/routes/tenant-roles.tsp";
