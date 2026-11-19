@@ -1,9 +1,10 @@
 {
   "schema": 1,
   "project": "saas-identity-platform-shared",
-  "current_task": "2026-11-18 seed manifest 计数修复：sys_menu 41→42 补 dfd7f09 REQ-2026-042 T1 洗链实面（3e5ad11），双门全绿",
-  "last_session_at": "2026-11-18",
+  "current_task": "2026-11-19 REQ-2026-038 平台用户管理补登契约仓 + L5 fn-ID 绑定收口（f847c28），gate 全绿",
+  "last_session_at": "2026-11-19",
   "done": [
+    "2026-11-19: REQ-2026-038 补登——GET /admin/users（admin-users.tsp，2026-11-05 人裁获批）+ SysUser.password optional + 树 M01.F05/GA 翻转 + openapi 再 emit；L5 红（admin-users 0 挂）收口=tsp op 补 fn-ID 注释绑定（先例 tenant-members M01.F02.I01）；f847c28 已提交；消费仓零同步（注释不进产物，nextjs 批 18 已落地）",
     "2026-11-18: seeds/manifest.json sys_menu count 41→42 + note 溯源（dfd7f09 洗链 42 行漏 bump manifest，seed 三方对齐门红在库）；种子行零改动；3e5ad11 已提交；saas-shared+saas-nextjs 双门 EXIT=0",
     "2026-09-19 family-leftovers wave 收口（Task 6）：--all 三轮未获绿（全部环境注入类红），待带 canonical env 复跑归位",
     "Round 4-5：文档基线补齐（REQ-2026-023 审计/REQ-2026-024 切租户+邀请/REQ-2026-025 菜单结构 3 个新 REQ；docs/design/ 下 5 个设计 doc 含 flow-function-map.md canonical for orphan_whitelist）",
