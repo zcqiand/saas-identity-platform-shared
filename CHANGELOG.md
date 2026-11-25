@@ -5,6 +5,16 @@
 
 ## [Unreleased]
 
+- fix(scripts): **seed-db CLI _dev 目标护栏**（2026-11-25 人批立项，saas_dev 空库
+  二度事件防复发③）——本脚本先 TRUNCATE 全量重灌，打在 dev 库上且中途死掉正是
+  事故形状（TRUNCATE 已提交、灌库零落行）。新增导出纯函数 `assertDevGuard`：
+  库名 `*_dev` 结尾且 `SEED_DB_ALLOW_DEV=yes`（逐字，1/true/YES 不算）缺席即抛错
+  exit 1、拦在连接前；`*_test` 直放；`seedDatabase()` 测试注入路径不经过本函数。
+  main() 接线 + seed-db.d.mts 声明 + tests/seed-db-dev-guard.test.ts 8 用例
+  （RED 8 红→GREEN 8 绿→CLI 端到端实证 exit=1）。同批 .env.test PG_DATABASE
+  saas_dev→saas_test（防复发②：测试态永不指 _dev；key 集合不变）。
+  兄弟仓同步清单：springboot / aspnetcore（.env.test 三键同改指 saas_test）。
+
 - feat(contract): **REQ-2026-038 平台用户管理补登契约仓**——`GET /admin/users`
   （admin-users.tsp，2026-11-05 人裁 AskUserQuestion 获批）+ main.tsp import +
   SysUser.password 改 optional（2026-11-05 人裁：「重建即复用」语义下命中既有用户

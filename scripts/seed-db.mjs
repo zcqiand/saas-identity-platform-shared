@@ -101,6 +101,31 @@ const statusToSmallint = (s) =>
 // msw menu type → sys_menu.type smallint（与 nextjs/aspnetcore 一致：group=1 page=2）
 const menuTypeToSmallint = (t) => (t === "directory" ? 1 : t === "menu" ? 2 : 3);
 
+// ── _dev 目标护栏（2026-11-25 人批立项，saas_dev 空库二度事件）───────────────
+// 本脚本先 TRUNCATE 全量重灌再灌——打在 dev 库上且中途死掉，正是二度事故的形状
+// （TRUNCATE 已提交、灌库零落行、无日志不可归因）。CLI 主路径对库名 *_dev 结尾的
+// 目标要求 SEED_DB_ALLOW_DEV=yes 显式放行；*_test 直放。seedDatabase() 测试注入
+// 路径不经过本函数，不受影响。放行值必须逐字 "yes"（1/true/YES 不算——显式优先）。
+export function assertDevGuard(databaseUrl, allowDev = process.env.SEED_DB_ALLOW_DEV) {
+  let dbName;
+  try {
+    dbName = decodeURIComponent(new URL(databaseUrl).pathname).replace(/^\//, "");
+  } catch {
+    throw new Error(
+      `[seed-db] DATABASE_URL 不是可解析的 postgresql:// URL: ${JSON.stringify(databaseUrl)}`,
+    );
+  }
+  if (!dbName.endsWith("_dev")) return dbName;
+  if (allowDev !== "yes") {
+    throw new Error(
+      `[seed-db] 目标库「${dbName}」是 dev 库 —— 本脚本先 TRUNCATE 全量重灌，` +
+        `是破坏性操作（2026-11-25 saas_dev 空库二度事故后立项的护栏）。\n` +
+        `  确认要灌 dev 库：SEED_DB_ALLOW_DEV=yes 显式放行；否则改指 *_test。`,
+    );
+  }
+  return dbName;
+}
+
 // ── 灌库主体（导出：集成测试注入种子直连复用；CLI 由 main 装配）─────────────
 // 返回摘要计数；sys_menu_skipped = fail-safe skip 的菜单行数（ADR-0019）。
 export async function seedDatabase(client, seeds) {
@@ -332,6 +357,9 @@ async function main() {
   });
 
   try {
+    // _dev 护栏（2026-11-25 人批）：连接前先判，抛错进下方 catch 统一 exit 1
+    assertDevGuard(DATABASE_URL);
+
     console.log(
       `[seed-db] 连接 ${DATABASE_URL.replace(/:[^:@/]+@/, ":***@")} ...`,
     );

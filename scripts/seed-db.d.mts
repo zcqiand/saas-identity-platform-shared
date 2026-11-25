@@ -113,3 +113,11 @@ export function seedDatabase(
   client: SeedDbClient,
   seeds: SeedSet,
 ): Promise<SeedSummary>;
+
+/**
+ * _dev 目标护栏（2026-11-25 人批立项，saas_dev 空库二度事件）：
+ * 库名 *_dev 结尾且放行值非逐字 "yes"（缺省读 env SEED_DB_ALLOW_DEV）→ 抛错；
+ * *_test 直放。仅 CLI 主路径（main）消费；seedDatabase() 注入路径不经过本函数。
+ * 返回解析出的库名。
+ */
+export function assertDevGuard(databaseUrl: string, allowDev?: string): string;
