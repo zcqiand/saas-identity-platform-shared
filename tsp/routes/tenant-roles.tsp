@@ -39,5 +39,5 @@ namespace Saas.Identity.Shared.TenantRoles {
   @route("/{roleId}")
   op deleteSysRole(@path tenantId: string, @path roleId: string): void | ErrorResponse;
 
-  // M00.F04.I01 permission matrix binding; menu grants live under M00.F04.I02-I04
+  // M00.F04.I01 permission matrix binding; menu grants live under tenant-role-menus.tsp（其注释自绑 I02-I04）
 }

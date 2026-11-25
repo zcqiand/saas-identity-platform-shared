@@ -5,6 +5,14 @@
 
 ## [Unreleased]
 
+- fix(tsp): **L5.inventory 注释级 fn-ID 多挂修复**（2026-11-25 人批，saas_dev 空库
+  二度事件排查尾巴）——L5 checker 会把 op 之间 `//` 注释里的全部 fn-ID 字面量并进
+  绑定集，行文引用他仓 ID 的散文注释造成正向多挂红：admin-users.tsp 头注释删
+  `M01.F02.I01` 字面量（改为指路 tenant-members.tsp，不落 ID）；tenant-roles.tsp
+  尾部悬空注释删 `M00.F04.I02-I04` 字面量（menu grants 绑定归 tenant-role-menus.tsp
+  自持）。全 tsp 面扫过：其余 ID 注释均为纯绑定行，无同形污染。消费仓零同步
+  （注释不进 openapi 产物，L4.codegen 复验过）。兄弟仓同步清单：无。
+
 - fix(scripts): **seed-db CLI _dev 目标护栏**（2026-11-25 人批立项，saas_dev 空库
   二度事件防复发③）——本脚本先 TRUNCATE 全量重灌，打在 dev 库上且中途死掉正是
   事故形状（TRUNCATE 已提交、灌库零落行）。新增导出纯函数 `assertDevGuard`：
