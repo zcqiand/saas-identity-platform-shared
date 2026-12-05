@@ -121,3 +121,10 @@ export function seedDatabase(
  * 返回解析出的库名。
  */
 export function assertDevGuard(databaseUrl: string, allowDev?: string): string;
+
+/**
+ * tenant 域两态正典映射（2026-12-05 人裁）：tenant 表 status smallint
+ * 只有 1=active(启用) / 0=suspended(停用)；数字透传。
+ * 不复用 ADR-0032 四值通用映射（sys_user/tenant_member 域专用）。
+ */
+export function tenantStatusToSmallint(status: number | string): number;

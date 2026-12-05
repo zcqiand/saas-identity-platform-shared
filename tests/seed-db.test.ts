@@ -7,7 +7,7 @@ import { spawnSync, execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { seedDatabase } from "../scripts/seed-db.mjs";
+import { seedDatabase, tenantStatusToSmallint } from "../scripts/seed-db.mjs";
 import type { SeedMenu, SeedRole, SeedSet } from "../scripts/seed-db.d.mts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -24,6 +24,32 @@ describe("seed-db 契约", () => {
     });
     expect(r.status).toBe(1);
     expect(r.stderr).toContain("DATABASE_URL");
+  });
+});
+
+// tenant 域两态正典（2026-12-05 人裁，ADR 见 docs/adr/ 同批新档）：tenant 表
+// status smallint 只有两态 1=active(启用) / 0=suspended(停用)——灌库映射 tenant
+// 专用化，与通用 statusToSmallint（ADR-0032 四值，sys_user/tenant_member 域）
+// 分离。种子 JSON 字符串语义不变（"active"/"suspended"）。
+describe("tenantStatusToSmallint 两态正典（2026-12-05 人裁）", () => {
+  it("suspended→0，active→1，数字透传（oauth_client 同款 roundtrip 形状）", () => {
+    expect(tenantStatusToSmallint("suspended")).toBe(0);
+    expect(tenantStatusToSmallint("active")).toBe(1);
+    expect(tenantStatusToSmallint(1)).toBe(1);
+    expect(tenantStatusToSmallint(0)).toBe(0);
+  });
+
+  it("种子契约锚：tenant.json initech=suspended 灌库后必为 0、acme 必为 1", () => {
+    const tenants = require("./seeds/tenant.json") as Array<{
+      tenantKey: string;
+      status: string;
+    }>;
+    const initech = tenants.find((t) => t.tenantKey === "initech");
+    const acme = tenants.find((t) => t.tenantKey === "acme");
+    expect(initech).toBeTruthy();
+    expect(acme).toBeTruthy();
+    expect(tenantStatusToSmallint(initech!.status)).toBe(0);
+    expect(tenantStatusToSmallint(acme!.status)).toBe(1);
   });
 });
 

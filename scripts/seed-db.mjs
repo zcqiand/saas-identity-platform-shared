@@ -16,7 +16,8 @@
 // OAuth 中心模型（oauth_client / sys_user / tenant / tenant_member / ...），
 // 旧脚本灌的 12 张旧表（users/apps/api_keys/audit_events...）已不存在。
 // 映射约定（msw fixture 旧模型 → 新 schema）：
-//   tenants   → tenant            code→tenant_key, status "active"→1
+//   tenants   → tenant            code→tenant_key, status 两态 "active"→1/"suspended"→0
+//                                 （2026-12-05 人裁，tenantStatusToSmallint）
 //   users     → sys_user          全局自然人（无 tenantId/roleIds 列）；
 //                                 password 灌 "plain:dev123456"（家族 dev 约定，
 //                                 与 aspnetcore/nextjs login 的 Phase 5 校验对齐）
@@ -98,6 +99,13 @@ function loadJson(name) {
 // 与 src/lib/member-roles.ts MEMBER_STATUS_TO_SMALLINT 同源）
 const statusToSmallint = (s) =>
   typeof s === "number" ? s : s === "active" ? 1 : s === "invited" ? 2 : s === "suspended" ? 3 : 0;
+// tenant 域两态正典（2026-12-05 人裁，suite docs/adr 同批新档）：tenant 表 status
+// smallint 只有 1=active(启用) / 0=suspended(停用)——不复用 ADR-0032 四值映射
+// （suspended 曾灌 3，与 nextjs/aspnetcore/django 的 2=suspended 读侧三套并存即
+// 本批收敛引信）。写侧各后端同为 1/0（oauth_client 数字 roundtrip 同形状）。
+const tenantStatusToSmallint = (s) =>
+  typeof s === "number" ? s : s === "active" ? 1 : 0;
+export { tenantStatusToSmallint };
 // msw menu type → sys_menu.type smallint（与 nextjs/aspnetcore 一致：group=1 page=2）
 const menuTypeToSmallint = (t) => (t === "directory" ? 1 : t === "menu" ? 2 : 3);
 
@@ -163,7 +171,7 @@ export async function seedDatabase(client, seeds) {
     "tenant",
     ["id", "tenant_key", "name", "status", "created_at", "updated_at"],
     tenants.map((t) => [
-      resolveId(t.id), t.tenantKey, t.name, statusToSmallint(t.status),
+      resolveId(t.id), t.tenantKey, t.name, tenantStatusToSmallint(t.status),
       t.createdAt, t.updatedAt,
     ]),
   );

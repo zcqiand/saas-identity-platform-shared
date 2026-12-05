@@ -5,6 +5,16 @@
 
 ## [Unreleased]
 
+- fix(scripts): **tenant 域两态正典——灌库映射 tenant 专用化**（2026-12-05 人裁，
+  suite ADR-0057；react 镜像批终审引信：nextjs 2=suspended 与灌库 initech=3 错位
+  致停用租户线上呈启用，家族三套映射并存病谱见 ADR）——seed-db.mjs 新增导出
+  `tenantStatusToSmallint`（suspended→0 / active→1 / 数字透传），tenant 行灌库
+  改走专用映射；通用 `statusToSmallint`（ADR-0032 四值）只服务 oauth_client
+  透传/sys_user/tenant_member，不受波及。tests/seed-db.test.ts 新增两态正典
+  单元段（含种子契约锚 initech→0 / acme→1）。种子 JSON 字符串语义不变；重浇
+  双库后库面只剩 0/1。兄弟仓同步清单：nextjs / contract-test / springboot /
+  fastapi / rails / laravel / aspnetcore / django（同批全家族两态收敛）。
+
 - fix(tsp): **L5.inventory 注释级 fn-ID 多挂修复**（2026-11-25 人批，saas_dev 空库
   二度事件排查尾巴）——L5 checker 会把 op 之间 `//` 注释里的全部 fn-ID 字面量并进
   绑定集，行文引用他仓 ID 的散文注释造成正向多挂红：admin-users.tsp 头注释删
