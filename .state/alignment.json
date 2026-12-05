@@ -6,7 +6,7 @@
     "features": 14,
     "items": 55
   },
-  "warnings_total": 44,
+  "warnings_total": 43,
   "warnings": {
     "已上线但无设计映射": [
       "M00.F04.I02",
@@ -18,7 +18,6 @@
       "M00.F01.I03",
       "M00.F01.I04",
       "M00.F01.I05",
-      "M00.F02.I06",
       "M00.F02.I08",
       "M01.F02.I01",
       "M01.F04.I03",
@@ -137,11 +136,11 @@
         "docs\\design\\user-model.md"
       ],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:995 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:1121 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:1021 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:2597 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1104 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1324 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1201 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1396 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write.test.ts:987 (path)"
       ],
       "entry": []
@@ -158,11 +157,11 @@
         "docs\\design\\user-model.md"
       ],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:995 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:1121 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:1021 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:2597 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1104 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1324 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1201 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1396 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write.test.ts:987 (path)"
       ],
       "entry": []
@@ -226,7 +225,9 @@
       "designs": [
         "docs\\design\\user-model.md"
       ],
-      "tests": [],
+      "tests": [
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:8595 (annot)"
+      ],
       "entry": []
     },
     "M00.F02.I07": {
@@ -616,7 +617,8 @@
       "flows": [],
       "designs": [],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:1079 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:1205 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:1348 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\admin-users-search.test.ts:151 (path)"
       ],
       "entry": []
