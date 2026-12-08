@@ -1114,41 +1114,6 @@ paths:
           application/json:
             schema:
               $ref: '#/components/schemas/CreateSysUserRequest'
-  /api/v1/tenants/{tenantId}/members/invitations:
-    post:
-      operationId: TenantMembers_inviteTenantUser
-      parameters:
-        - name: tenantId
-          in: path
-          required: true
-          schema:
-            type: string
-      responses:
-        '200':
-          description: The request has succeeded.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/TenantMemberView'
-        default:
-          description: An unexpected error response.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ErrorResponse'
-      tags:
-        - tenant-members
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              type: object
-              properties:
-                email:
-                  type: string
-                mobile:
-                  type: string
   /api/v1/tenants/{tenantId}/members/{userId}:
     get:
       operationId: TenantMembers_getTenantUser
@@ -1609,6 +1574,7 @@ components:
         - clientId
         - redirectUri
         - responseType
+        - scope
         - state
       properties:
         clientId:
@@ -1623,6 +1589,7 @@ components:
             - code
         scope:
           type: string
+          minLength: 1
         state:
           type: string
     CreateOAuthClientRequest:
@@ -2189,38 +2156,6 @@ components:
         createdAt:
           type: string
           format: date-time
-    TenantMember:
-      type: object
-      required:
-        - id
-        - tenantId
-        - userId
-        - isOwner
-        - status
-        - createdAt
-        - updatedAt
-      properties:
-        id:
-          type: string
-          format: uuid
-        tenantId:
-          type: string
-          format: uuid
-        userId:
-          type: string
-          format: uuid
-        memberName:
-          type: string
-        isOwner:
-          type: boolean
-        status:
-          $ref: '#/components/schemas/TenantMemberStatus'
-        createdAt:
-          type: string
-          format: date-time
-        updatedAt:
-          type: string
-          format: date-time
     TenantMemberStatus:
       type: string
       enum:
@@ -2264,21 +2199,6 @@ components:
         updatedAt:
           type: string
           format: date-time
-    TenantMemberView:
-      type: object
-      required:
-        - member
-        - user
-        - roles
-      properties:
-        member:
-          $ref: '#/components/schemas/TenantMember'
-        user:
-          $ref: '#/components/schemas/SysUser'
-        roles:
-          type: array
-          items:
-            type: string
     TenantMembership:
       type: object
       required:

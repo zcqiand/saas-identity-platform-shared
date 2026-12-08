@@ -18,7 +18,7 @@
 | **M00.F02.I03** | `GET /tenants/{tenantId}/members/{userId}` | 成员详情（嵌套 member + user 视图）；跨租户寻址由 tenant guard 拒绝（403/404） | `tsp/routes/tenant-members.tsp:24 @get getTenantUser` |
 | **M00.F02.I04** | `PATCH /tenants/{tenantId}/members/{userId}` | 更新成员基础字段（email/mobile 等，不动角色关系） | `tsp/routes/tenant-members.tsp:29 @patch updateTenantUser` |
 | **M00.F02.I05** | `DELETE /tenants/{tenantId}/members/{userId}` | 只断 membership，不删全局 `sys_user` 行 | `tsp/routes/tenant-members.tsp:38 @delete deleteTenantUser` |
-| **M00.F02.I02** | `POST /tenants/{tenantId}/members` | 创建成员；CreateSysUserRequest{username,email,password,displayName?,roleIds?} → TenantMemberUserView；区别于 **M00.F02.I06** 邀请（邀请是发邮件，本 op 直接落地） | `tsp/routes/tenant-members.tsp:20 @post createTenantUser` |
+| **M00.F02.I02** | `POST /tenants/{tenantId}/members` | 创建成员；CreateSysUserRequest{username,email,password,displayName?,roleIds?} → TenantMemberUserView；原并列的 **M00.F02.I06** 邀请已废弃（2026-12-08 人裁①，本 op 即替代形态） | `tsp/routes/tenant-members.tsp:20 @post createTenantUser` |
 | **M00.F02.I08** | `PATCH /tenants/{tenantId}/members/{userId}/status` | 启用/停用成员（写 `tenant_member.status`；DB 值非 enum 序号，见 aspnetcore Status 测试） | `tsp/routes/tenant-members.tsp:61 @patch changeTenantUserStatus` |
 
 ### 1.2 角色成员（分配角色）
@@ -91,8 +91,8 @@
 | 入口 | 端点 | 用途 | 副作用 |
 |---|---|---|---|
 | **M00.F02.I02** 创建 | `POST /tenants/{t}/users` | admin 直接落地（密码由 admin 设定或系统生成） | 写 `users` + `tenant_member` + `tenant_member_role` |
-| **M00.F02.I06** 邀请 | `POST /tenants/{t}/invitations` | 发邮件让用户自注册（7 天 token） | 写 invitations 表 + 发邮件（msw 返 mock token）|
-| **M00.F02.I07** 接受邀请 | `POST /invitations/{token}/accept` | 用户点链接后落地 | 写 `tenant_memberships` + invitation 行标 accepted |
+| ~~M00.F02.I06 邀请~~ | ~~`POST /tenants/{t}/invitations`~~ | 已废弃（2026-12-08 人裁①：invitations 链全家族退役） | ~~写 invitations 表 + 发邮件~~ |
+| ~~M00.F02.I07 接受邀请~~ | ~~`POST /invitations/{token}/accept`~~ | 已废弃（随 I06 同裁定链，全家族从未交付） | ~~写 `tenant_memberships` + invitation 行标 accepted~~ |
 
 详见 [REQ-2026-024 §2.3](../requirements/REQ-2026-024-tenant-switch-and-user-invite.md)。
 

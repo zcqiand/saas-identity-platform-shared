@@ -51,14 +51,9 @@ namespace Saas.Identity.Shared.TenantMembers {
     @body body: SetTenantMemberRolesRequest,
   ): TenantMemberUserView | ErrorResponse;
 
-  // M00.F02.I06 invite a global account into a tenant
-  // 邀请端点维持嵌套 TenantMemberView（oracle 方案 C，不随裁决 1 扁平化）
-  @post
-  @route("/invitations")
-  op inviteTenantUser(
-    @path tenantId: string,
-    @body body: { email?: string; mobile?: string },
-  ): TenantMemberView | ErrorResponse;
+  // invitations 链已退役（2026-12-08 人裁①）：nextjs 2026-11-04 退役推全家族，契约
+  // 随之收口；替代形态=成员管理页「搜索选人直建」（见上方创建成员 op）。op 本体移除，
+  // 生成物随 emit 同步消失；功能树两行已翻已废弃（tree_change 正门同批）。
 
   // M00.F02.I08 member status toggle (enable/disable)
   @patch

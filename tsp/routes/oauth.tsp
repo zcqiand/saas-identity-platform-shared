@@ -27,7 +27,11 @@ model AuthorizeCodeRequest {
 
   responseType: "code";
 
-  scope?: string;
+  // 2026-12-08 人裁③：scope 改必填（optional→required）。授权码必须锚定 scope
+  // 落库供 token 交换校验（安全保底语义，nextjs 5.59 B-1 min(1) 在先；
+  // 契约此前 optional 过松）。
+  @minLength(1)
+  scope: string;
 
   state: string;
 }

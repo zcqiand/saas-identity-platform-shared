@@ -5,6 +5,22 @@
 
 ## [Unreleased]
 
+- feat(contract): **invitations op 退役 + authorize scope 改必填**（2026-12-08 人裁①③，
+  用户会话内明示「按退役处理」与「改契约」）双契约变更一次 emit：
+  ① `tsp/routes/tenant-members.tsp` 移除 `inviteTenantUser`（POST
+  `/tenants/{t}/members/invitations`）——nextjs 2026-11-04 退役推全家族收口，替代
+  形态=「搜索选人直建」（createTenantUser）。功能树 M00.F02.I06（已上线→已废弃）/
+  I07（规划→已废弃）tree_change 正门同批（批准依据=人裁①会话明示，提案 reason
+  引用在案）；flow-function-map / user-model 五处引用同批注记。
+  ③ `tsp/routes/oauth.tsp` `AuthorizeCodeRequest.scope` optional→必填
+  （@minLength(1)）——授权码必须锚定 scope 落库供 token 交换校验（nextjs 5.59
+  B-1 min(1) 保底语义在先，契约此前过松）。生成物 required 数组含 scope。
+  指纹：tsp 注释含裸功能 ID 会被 L5.inventory 锚到下一 op（多挂假红）——退役注记
+  注释禁写 M 前缀 ID。消费仓回放清单（硬规则 §2 同批纪律，随批逐仓）：aspnetcore /
+  springboot / rails / fastapi / kotlin / laravel（invitations 移除 + scope 必填
+  400/422）；nextjs（两者皆已合规零改动）/ go·django（无 authorize 无 invitations
+  零改动）；CT 断言面同批；flutter 生成物+树行回放另批。
+
 - fix(scripts): **tenant 域两态正典——灌库映射 tenant 专用化**（2026-12-05 人裁，
   suite ADR-0057；react 镜像批终审引信：nextjs 2=suspended 与灌库 initech=3 错位
   致停用租户线上呈启用，家族三套映射并存病谱见 ADR）——seed-db.mjs 新增导出
