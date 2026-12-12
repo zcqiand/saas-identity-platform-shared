@@ -1,6 +1,6 @@
 # SaaS マルチテナント・マルチアプリケーション ID プラットフォーム · 契約リポジトリ
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | 日本語
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語
 
 SaaS マルチテナント・マルチアプリケーション ID プラットフォーム・ファミリー全体の契約の源流 —— TypeSpec を唯一の真実源とし、OpenAPI 3.1 と SQL DDL を生成します（ファミリー唯一の真実源）。
 
