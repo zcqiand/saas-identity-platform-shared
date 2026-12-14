@@ -70,7 +70,7 @@
         "docs\\design\\target-ddl-permission-isolation.md"
       ],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\admin-tenants.test.ts:1024 (path)"
+        "output\\saas-identity-platform-contract-test\\tests\\admin-tenants.test.ts:1077 (path)"
       ],
       "entry": []
     },
@@ -84,7 +84,7 @@
         "docs\\design\\ui-interaction-spec.md"
       ],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\admin-tenants.test.ts:1024 (path)"
+        "output\\saas-identity-platform-contract-test\\tests\\admin-tenants.test.ts:1077 (path)"
       ],
       "entry": []
     },
@@ -140,7 +140,7 @@
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:1021 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:2597 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1201 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1396 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1401 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write.test.ts:987 (path)"
       ],
       "entry": []
@@ -161,7 +161,7 @@
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:1021 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:2597 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-relink.test.ts:1201 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1396 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:1401 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write.test.ts:987 (path)"
       ],
       "entry": []
@@ -210,13 +210,15 @@
         "docs\\design\\user-model.md"
       ],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:3771 (path)"
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-read.test.ts:3771 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:755 (annot)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:8566 (annot)"
       ],
       "entry": []
     },
     "M00.F02.I06": {
-      "name": "邀请成员",
-      "status": "已上线",
+      "name": "~~邀请成员~~",
+      "status": "已废弃",
       "type": "接口",
       "requirements": [],
       "flows": [
@@ -225,14 +227,12 @@
       "designs": [
         "docs\\design\\user-model.md"
       ],
-      "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\tenant-members-write-2.test.ts:8595 (annot)"
-      ],
+      "tests": [],
       "entry": []
     },
     "M00.F02.I07": {
-      "name": "接受邀请",
-      "status": "规划",
+      "name": "~~接受邀请~~",
+      "status": "已废弃",
       "type": "接口",
       "requirements": [],
       "flows": [
@@ -365,6 +365,8 @@
       ],
       "tests": [
         "output\\saas-identity-platform-contract-test\\tests\\tenant-role-menus-write.test.ts:1223 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-role-menus-write.test.ts:6171 (annot)",
+        "output\\saas-identity-platform-contract-test\\tests\\tenant-role-menus-write.test.ts:6288 (annot)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-roles-read.test.ts:3965 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\tenant-roles-write.test.ts:1193 (path)"
       ],
@@ -733,13 +735,15 @@
         "docs\\design\\oauth-architecture.md"
       ],
       "tests": [
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:10770 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:1799 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:2700 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:3431 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:4566 (path)",
         "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:5331 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:8048 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:9541 (path)"
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:6229 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:6564 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:9277 (path)"
       ],
       "entry": []
     },
@@ -756,12 +760,12 @@
         "docs\\design\\oauth-architecture.md"
       ],
       "tests": [
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:11105 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:12055 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:6035 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:7267 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:8493 (path)",
-        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:9983 (path)"
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:11212 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:12334 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:13284 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:7264 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:8496 (path)",
+        "output\\saas-identity-platform-contract-test\\tests\\oauth.test.ts:9722 (path)"
       ],
       "entry": []
     },

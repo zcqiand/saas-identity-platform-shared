@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "approved": false,
+  "base_sha": "a5ff8944213cbb31",
+  "summary": "invitations 链全家族退役（2026-12-08 人裁①）：I06 邀请成员 翻已废弃，I07 接受邀请（依赖邀请链、从未实现）随之废弃；tsp op inviteTenantUser 同批移除，emit 生成物同步",
+  "changes": [
+    {
+      "id": "M00.F02.I06",
+      "action": "废弃",
+      "name": "邀请成员",
+      "reason": "2026-12-08 人裁①（用户会话内明示「按退役处理」）：nextjs 邀请链 2026-11-04 已退役（搜索选人直建替代），shared op 退役挂账当日清偿——契约与实现对齐；flutter M00.F02.I06 live 405 阻塞验收（REQ-2026-013）为触发面"
+    },
+    {
+      "id": "M00.F02.I07",
+      "action": "废弃",
+      "name": "接受邀请",
+      "reason": "2026-12-08 人裁① 同裁定链：I07 依赖邀请 token（REQ-2026-024 §2.3），宿主 op 退役后不可实现，且全家族从未交付（规划态）；随 I06 一并废弃避免僵尸规划行"
+    }
+  ],
+  "sync_files": [
+    "tsp/routes/tenant-members.tsp"
+  ],
+  "applied_at": "2026-12-08T11:59:44+0800"
+}

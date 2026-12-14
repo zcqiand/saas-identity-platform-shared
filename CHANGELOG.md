@@ -5,6 +5,13 @@
 
 ## [Unreleased]
 
+- fix(scripts): migrate-db.mjs DATABASE_URL 形态反向解析 PG_*（2026-12-14，lab shared 同款
+  回放）——drizzle.config.ts 只认 PG_*（fail-fast，ADR-0019），DATABASE_URL 形态入口
+  （e2e ci.yml 的 `DATABASE_URL="$E2E_DATABASE_URL" node scripts/migrate-db.mjs`）此前
+  drizzle-kit 子进程读到空 PG_HOST 直接退出=`PG_HOST env required`，saas e2e 定时 CI
+  连红 5 天（run 49072697581 同形状）。修：DATABASE_URL 在场时解析 hostname/port/user/
+  password/dbname 灌 PG_*（显式 PG_* 优先不覆盖）。saas_test 本机 red→green 实证。
+
 - feat(contract): **invitations op 退役 + authorize scope 改必填**（2026-12-08 人裁①③，
   用户会话内明示「按退役处理」与「改契约」）双契约变更一次 emit：
   ① `tsp/routes/tenant-members.tsp` 移除 `inviteTenantUser`（POST

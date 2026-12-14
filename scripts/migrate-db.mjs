@@ -37,6 +37,17 @@ function buildDrizzleKitEnv() {
     const password = requireEnv("PG_PASSWORD");
     const database = requireEnv("PG_DATABASE");
     env.DATABASE_URL = `postgresql://${encodeURIComponent(user)}:${encodeURIComponent(password)}@${host}:${port}/${database}`;
+  } else {
+    // drizzle.config.ts 只认 PG_*（fail-fast，ADR-0019），不认 DATABASE_URL。
+    // DATABASE_URL 形态入口（e2e ci.yml 用它）必须反向解析出 PG_*，
+    // 否则 drizzle-kit 子进程读到空 PG_HOST 直接退出（2026-12-14 lab 家族
+    // e2e 定时 CI 连红根因，saas 同形状回放；red→green 实证见 lab shared 同批）。
+    const url = new URL(env.DATABASE_URL);
+    env.PG_HOST = env.PG_HOST || url.hostname;
+    env.PG_PORT = env.PG_PORT || url.port || "5432";
+    env.PG_USER = env.PG_USER || decodeURIComponent(url.username);
+    env.PG_PASSWORD = env.PG_PASSWORD || decodeURIComponent(url.password);
+    env.PG_DATABASE = env.PG_DATABASE || url.pathname.replace(/^\//, "");
   }
   return env;
 }
