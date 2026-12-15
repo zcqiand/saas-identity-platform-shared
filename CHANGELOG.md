@@ -5,6 +5,12 @@
 
 ## [Unreleased]
 
+- chore(contract): **invitations 死模型清理（2026-12-15，0aa9bf7 op 退役收尾）**：
+  `tsp/models/tenant-member.tsp` 删 `TenantMemberView`（邀请端点专用嵌套视图）与
+  `TenantMember`（DB 行模型，仅被前者引用）+ 邀请端点陈旧注释清。openapi.yaml 零
+  diff——TypeSpec emitter 只发 op 可达模型，0aa9bf7 删 op 时两者已自动摘出产物；
+  本次=SSOT 源面卫生清。门 L0-L5 全绿 exit 0（L5 端点↔树 1:1 PASS）。
+
 - fix(scripts): migrate-db.mjs DATABASE_URL 形态反向解析 PG_*（2026-12-14，lab shared 同款
   回放）——drizzle.config.ts 只认 PG_*（fail-fast，ADR-0019），DATABASE_URL 形态入口
   （e2e ci.yml 的 `DATABASE_URL="$E2E_DATABASE_URL" node scripts/migrate-db.mjs`）此前

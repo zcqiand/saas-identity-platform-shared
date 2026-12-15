@@ -1,7 +1,9 @@
 using TypeSpec.Http;
 
 // tenant_member — the tenant-local identity for a global sys_user.
-// TS model: TenantMember ↔ DB table: public.tenant_member (ADR-0025 schema-first)
+// 嵌套行模型已退役（见下）；本文件现承载状态枚举与扁平视图/membership 行。
+// tenant_member 的嵌套行模型与邀请嵌套视图已随 invitations 链退役删除
+// （2026-12-08 人裁①；op 移除见 routes/tenant-members.tsp，死模型清理 2026-12-15）。
 namespace Saas.Identity.Shared;
 
 // 裁决 2（2026-09-12）：值域扩为 active | invited | suspended | disabled。
@@ -13,27 +15,6 @@ enum TenantMemberStatus {
   invited,
   suspended,
   disabled,
-}
-
-// tenant_member 行（DB: public.tenant_member，ADR-0025 schema-first）。
-// 仅嵌套视图 TenantMemberView（邀请端点）引用；成员 CRUD 已按裁决 1 改扁平
-// TenantMemberUserView，此处不再承载 roleIds/joinedAt。
-model TenantMember {
-  @format("uuid") id: string;
-
-  @format("uuid") tenantId: string;
-
-  @format("uuid") userId: string;
-
-  memberName?: string;
-
-  isOwner: boolean;
-
-  status: TenantMemberStatus;
-
-  createdAt: utcDateTime;
-
-  updatedAt: utcDateTime;
 }
 
 // tenant_memberships 行（DB: tenant_memberships）——login.availableTenants、
@@ -98,16 +79,6 @@ model CurrentUser {
   memberships: TenantMembership[];
 
   @format("uuid") currentTenantId?: string;
-}
-
-// 邀请端点（POST /tenants/{t}/members/invitations）维持嵌套视图（oracle 方案 C）：
-// member = tenant_member 行，user = sys_user 行（邀请态挂 user.status），roles 为空数组。
-model TenantMemberView {
-  member: TenantMember;
-
-  user: SysUser;
-
-  roles: string[];
 }
 
 model SetTenantMemberRolesRequest {
