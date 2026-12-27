@@ -1,0 +1,47 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000011",
+    "name": "ACME Corp (繁體中文)",
+    "status": "active",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "settings": {},
+    "tenantKey": "acme-tw"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000012",
+    "name": "ACME Corp (English)",
+    "status": "active",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "settings": {},
+    "tenantKey": "acme-en"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000013",
+    "name": "ACME Corp (日本語)",
+    "status": "active",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "settings": {},
+    "tenantKey": "acme-ja"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000014",
+    "name": "ACME Corp (Deutsch)",
+    "status": "active",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "settings": {},
+    "tenantKey": "acme-de"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000015",
+    "name": "ACME Corp (Español)",
+    "status": "active",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "settings": {},
+    "tenantKey": "acme-es"
+  }
+]

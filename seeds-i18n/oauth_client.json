@@ -1,0 +1,537 @@
+[
+  {
+    "id": "22222222-2222-2222-2222-000000000001",
+    "description": "建築工程品質檢測實驗室資訊化管理系統",
+    "icon": "FlaskConical",
+    "sortOrder": 11,
+    "status": 1,
+    "clientId": "lab-management-tw",
+    "clientSecret": "lab-management-secret-tw",
+    "redirectUris": [
+      "http://localhost:5201/callback",
+      "http://localhost:5201/login",
+      "http://localhost:5202/login",
+      "http://localhost:5203/login",
+      "http://localhost:5200/login",
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "labman://oauth/callback"
+    ],
+    "scopes": [
+      "lab.read",
+      "lab.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "建築工程實驗室管理系統"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000002",
+    "description": "企業核心資源計劃與管理平台",
+    "icon": "Boxes",
+    "sortOrder": 12,
+    "status": 1,
+    "clientId": "erp-tw",
+    "clientSecret": "erp-secret-tw",
+    "redirectUris": [
+      "http://localhost:3010/callback"
+    ],
+    "scopes": [
+      "erp.read",
+      "erp.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "企業資源規劃系統"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000003",
+    "description": "客戶/商機/合約全生命週期管理",
+    "icon": "Users",
+    "sortOrder": 13,
+    "status": 1,
+    "clientId": "crm-tw",
+    "clientSecret": "crm-secret-tw",
+    "redirectUris": [
+      "http://localhost:3020/callback"
+    ],
+    "scopes": [
+      "crm.read",
+      "crm.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "客戶關係管理系統"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000004",
+    "description": "SaaS 多租戶多應用身分平台自身控制台（first-party client；登入頁 clientId 兜底，ADR-0030 後續 / B 方案 2026-09-11）",
+    "icon": "ShieldCheck",
+    "sortOrder": 14,
+    "status": 1,
+    "clientId": "saas-console-tw",
+    "clientSecret": "console-secret-tw",
+    "redirectUris": [
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "saasidentity://oauth/callback"
+    ],
+    "scopes": [
+      "openid",
+      "profile"
+    ],
+    "grantTypes": [
+      "authorization_code",
+      "refresh_token"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "SaaS 控制台"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000005",
+    "description": "Construction Engineering Quality Testing Laboratory Information Management System",
+    "icon": "FlaskConical",
+    "sortOrder": 21,
+    "status": 1,
+    "clientId": "lab-management-en",
+    "clientSecret": "lab-management-secret-en",
+    "redirectUris": [
+      "http://localhost:5201/callback",
+      "http://localhost:5201/login",
+      "http://localhost:5202/login",
+      "http://localhost:5203/login",
+      "http://localhost:5200/login",
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "labman://oauth/callback"
+    ],
+    "scopes": [
+      "lab.read",
+      "lab.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Construction Engineering Laboratory Management System"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000006",
+    "description": "Enterprise Core Resource Planning and Management Platform",
+    "icon": "Boxes",
+    "sortOrder": 22,
+    "status": 1,
+    "clientId": "erp-en",
+    "clientSecret": "erp-secret-en",
+    "redirectUris": [
+      "http://localhost:3010/callback"
+    ],
+    "scopes": [
+      "erp.read",
+      "erp.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Enterprise Resource Planning System"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000007",
+    "description": "Customer/opportunity/contract full lifecycle management",
+    "icon": "Users",
+    "sortOrder": 23,
+    "status": 1,
+    "clientId": "crm-en",
+    "clientSecret": "crm-secret-en",
+    "redirectUris": [
+      "http://localhost:3020/callback"
+    ],
+    "scopes": [
+      "crm.read",
+      "crm.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Customer Relationship Management System"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000008",
+    "description": "SaaS multi-tenant multi-application identity platform's own console (first-party client; login page clientId fallback, ADR-0030 follow-up / Option B 2026-09-11)",
+    "icon": "ShieldCheck",
+    "sortOrder": 24,
+    "status": 1,
+    "clientId": "saas-console-en",
+    "clientSecret": "console-secret-en",
+    "redirectUris": [
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "saasidentity://oauth/callback"
+    ],
+    "scopes": [
+      "openid",
+      "profile"
+    ],
+    "grantTypes": [
+      "authorization_code",
+      "refresh_token"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "SaaS Console"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000009",
+    "description": "建築工事品質検査ラボ情報化管理システム",
+    "icon": "FlaskConical",
+    "sortOrder": 31,
+    "status": 1,
+    "clientId": "lab-management-ja",
+    "clientSecret": "lab-management-secret-ja",
+    "redirectUris": [
+      "http://localhost:5201/callback",
+      "http://localhost:5201/login",
+      "http://localhost:5202/login",
+      "http://localhost:5203/login",
+      "http://localhost:5200/login",
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "labman://oauth/callback"
+    ],
+    "scopes": [
+      "lab.read",
+      "lab.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "建築工事ラボラトリ管理システム"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000010",
+    "description": "企業中核資源計画・管理プラットフォーム",
+    "icon": "Boxes",
+    "sortOrder": 32,
+    "status": 1,
+    "clientId": "erp-ja",
+    "clientSecret": "erp-secret-ja",
+    "redirectUris": [
+      "http://localhost:3010/callback"
+    ],
+    "scopes": [
+      "erp.read",
+      "erp.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "企業資源計画システム"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000011",
+    "description": "顧客/商談/契約の全ライフサイクル管理",
+    "icon": "Users",
+    "sortOrder": 33,
+    "status": 1,
+    "clientId": "crm-ja",
+    "clientSecret": "crm-secret-ja",
+    "redirectUris": [
+      "http://localhost:3020/callback"
+    ],
+    "scopes": [
+      "crm.read",
+      "crm.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "顧客関係管理システム"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000012",
+    "description": "SaaS マルチテナント・マルチアプリケーション ID プラットフォーム自体のコンソール（first-party client；ログインページ clientId フォールバック、ADR-0030 以降 / B 案 2026-09-11）",
+    "icon": "ShieldCheck",
+    "sortOrder": 34,
+    "status": 1,
+    "clientId": "saas-console-ja",
+    "clientSecret": "console-secret-ja",
+    "redirectUris": [
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "saasidentity://oauth/callback"
+    ],
+    "scopes": [
+      "openid",
+      "profile"
+    ],
+    "grantTypes": [
+      "authorization_code",
+      "refresh_token"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "SaaS コンソール"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000013",
+    "description": "Informatisierungssystem für Labore zur Qualitätsprüfung im Bauwesen",
+    "icon": "FlaskConical",
+    "sortOrder": 41,
+    "status": 1,
+    "clientId": "lab-management-de",
+    "clientSecret": "lab-management-secret-de",
+    "redirectUris": [
+      "http://localhost:5201/callback",
+      "http://localhost:5201/login",
+      "http://localhost:5202/login",
+      "http://localhost:5203/login",
+      "http://localhost:5200/login",
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "labman://oauth/callback"
+    ],
+    "scopes": [
+      "lab.read",
+      "lab.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Laborverwaltungssystem für Bauwesen"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000014",
+    "description": "Zentrale Ressourcenplanungs- und Managementplattform des Unternehmens",
+    "icon": "Boxes",
+    "sortOrder": 42,
+    "status": 1,
+    "clientId": "erp-de",
+    "clientSecret": "erp-secret-de",
+    "redirectUris": [
+      "http://localhost:3010/callback"
+    ],
+    "scopes": [
+      "erp.read",
+      "erp.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Enterprise-Resource-Planning-System"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000015",
+    "description": "Kunden-/Verkanschance-/Vertrags-Lebenszyklusmanagement",
+    "icon": "Users",
+    "sortOrder": 43,
+    "status": 1,
+    "clientId": "crm-de",
+    "clientSecret": "crm-secret-de",
+    "redirectUris": [
+      "http://localhost:3020/callback"
+    ],
+    "scopes": [
+      "crm.read",
+      "crm.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Customer-Relationship-Management-System"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000016",
+    "description": "SaaS-Mandantenfähige Multi-App-Identitätsplattform, eigenes Konsolen-Interface (First-Party-Client; clientId-Fallback auf der Anmeldeseite, ADR-0030 später / B-Lösung 2026-09-11)",
+    "icon": "ShieldCheck",
+    "sortOrder": 44,
+    "status": 1,
+    "clientId": "saas-console-de",
+    "clientSecret": "console-secret-de",
+    "redirectUris": [
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "saasidentity://oauth/callback"
+    ],
+    "scopes": [
+      "openid",
+      "profile"
+    ],
+    "grantTypes": [
+      "authorization_code",
+      "refresh_token"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "SaaS-Konsole"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000017",
+    "description": "Sistema informático de gestión de laboratorio de control de calidad de la construcción",
+    "icon": "FlaskConical",
+    "sortOrder": 51,
+    "status": 1,
+    "clientId": "lab-management-es",
+    "clientSecret": "lab-management-secret-es",
+    "redirectUris": [
+      "http://localhost:5201/callback",
+      "http://localhost:5201/login",
+      "http://localhost:5202/login",
+      "http://localhost:5203/login",
+      "http://localhost:5200/login",
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "labman://oauth/callback"
+    ],
+    "scopes": [
+      "lab.read",
+      "lab.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Sistema de gestión de laboratorio de ingeniería de construcción"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000018",
+    "description": "Plataforma central de planificación y gestión de recursos empresariales",
+    "icon": "Boxes",
+    "sortOrder": 52,
+    "status": 1,
+    "clientId": "erp-es",
+    "clientSecret": "erp-secret-es",
+    "redirectUris": [
+      "http://localhost:3010/callback"
+    ],
+    "scopes": [
+      "erp.read",
+      "erp.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Sistema de planificación de recursos empresariales"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000019",
+    "description": "Gestión del ciclo de vida completo de cliente/oportunidad/contrato",
+    "icon": "Users",
+    "sortOrder": 53,
+    "status": 1,
+    "clientId": "crm-es",
+    "clientSecret": "crm-secret-es",
+    "redirectUris": [
+      "http://localhost:3020/callback"
+    ],
+    "scopes": [
+      "crm.read",
+      "crm.write"
+    ],
+    "grantTypes": [
+      "client_credentials",
+      "authorization_code"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Sistema de gestión de relaciones con clientes"
+  },
+  {
+    "id": "22222222-2222-2222-2222-000000000020",
+    "description": "Consola propia de la plataforma de identidad SaaS multiinquilino y multiaplicación (cliente first-party; respaldo de clientId en la página de inicio de sesión, ADR-0030 posterior / solución B 2026-09-11)",
+    "icon": "ShieldCheck",
+    "sortOrder": 54,
+    "status": 1,
+    "clientId": "saas-console-es",
+    "clientSecret": "console-secret-es",
+    "redirectUris": [
+      "https://lab-nextjs.xiangru.uk/login",
+      "https://lab-react.xiangru.uk/login",
+      "https://lab-vue.xiangru.uk/login",
+      "saasidentity://oauth/callback"
+    ],
+    "scopes": [
+      "openid",
+      "profile"
+    ],
+    "grantTypes": [
+      "authorization_code",
+      "refresh_token"
+    ],
+    "isFirstParty": true,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientName": "Consola SaaS"
+  }
+]

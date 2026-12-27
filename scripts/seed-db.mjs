@@ -52,7 +52,7 @@
 import { createRequire } from "node:module";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SHARED_ROOT = resolve(__dirname, "..");
@@ -68,6 +68,9 @@ const ZERO_UUID = "00000000-0000-0000-0000-000000000000";
 const DEFAULT_CLIENT_ID = "lab-management";
 // tenant_application 固定 id：可读 UUID（0000..-d0..-..-..-000N，N=租户序号）
 const TENANT_APP_ID_PREFIX = "00000000-0000-0000-0000-d0000000000";
+// i18n 语言租户（tenantKey 形如 acme-<sfx>）：额外订阅本地化 lab-management-<sfx> 应用
+const LOCALE_SUFFIX_RE = /^(?:.*)-(tw|en|ja|de|es)$/;
+const TENANT_APP_LOCALE_FIRST_GROUP_PREFIX = "d1";
 
 const UUID_RE =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -93,6 +96,66 @@ function loadJson(name) {
     );
   }
 }
+
+// ── i18n 种子分文件（2026-12-28 人裁 B 案）─────────────────────────────────
+// 语言副本行住 seeds-i18n/（seeds/ 保持 base 口径，数量护栏/CI/CT 数据面确定性
+// 不变）。灌库侧按目标库名分流：*_test 只灌 base；dev/prod 演示库把 seeds-i18n
+// 副本行按表追加到 base 之后。无库名段 fail-fast（禁兜底，ADR-0019 同法）。
+const SEEDS_I18N_DIR = resolve(SHARED_ROOT, "seeds-i18n");
+
+export function shouldIncludeI18n(databaseUrl) {
+  const m = /\/([A-Za-z0-9_]+)(\?|$)/.exec(databaseUrl);
+  if (!m) {
+    throw new Error(
+      `[seed-db] DATABASE_URL 无库名段，拒绝判定 i18n 加灌与否: ${databaseUrl}`,
+    );
+  }
+  return !m[1].endsWith("_test");
+}
+
+// seeds-i18n 文件名 → seedDatabase 入参键（与 main() 的 loadJson 映射一一对应）
+const I18N_FILE_TO_KEY = {
+  "tenant.json": "tenants",
+  "sys_user.json": "users",
+  "sys_role.json": "roles",
+  "tenant_member.json": "memberships",
+  "oauth_client.json": "apps",
+  "sys_menu.json": "menus",
+  "sys_role_menu.json": "roleMenuGrants",
+};
+
+function loadI18nSeedSet() {
+  if (!existsSync(SEEDS_I18N_DIR)) return null;
+  const seedSet = {};
+  for (const file of readdirSync(SEEDS_I18N_DIR)) {
+    if (!file.endsWith(".json")) continue;
+    const key = I18N_FILE_TO_KEY[file];
+    if (!key) {
+      throw new Error(`[seed-db] seeds-i18n 存在未知文件（映射表须同步扩）: ${file}`);
+    }
+    seedSet[key] = JSON.parse(readFileSync(resolve(SEEDS_I18N_DIR, file), "utf-8"));
+  }
+  return Object.keys(seedSet).length ? seedSet : null;
+}
+
+// 副本行按表追加；i18n 出现 base 没有的键 = 表名拼错，fail-fast
+export function mergeI18nRows(base, i18n) {
+  const out = Object.fromEntries(
+    Object.entries(base).map(([k, rows]) => [k, [...rows]]),
+  );
+  for (const [key, rows] of Object.entries(i18n)) {
+    if (!(key in out)) {
+      throw new Error(`[seed-db] seeds-i18n 键在 base 种子不存在: ${key}`);
+    }
+    out[key] = [...out[key], ...rows];
+  }
+  return out;
+}
+
+function i18nRowCount(seedSet) {
+  return Object.values(seedSet).reduce((a, rows) => a + rows.length, 0);
+}
+
 
 // status → smallint：oauth_client.json 已契约化为 number（1=active, 0=disabled, 2=suspended）
 // 直接透传；tenant/user 等仍是 msw 字符串（ADR-0032 四值：1=active, 2=invited, 3=suspended, 0=disabled；
@@ -264,15 +327,33 @@ export async function seedDatabase(client, seeds) {
   );
 
   // 6. tenant_application（每租户订阅 DEFAULT_CLIENT_ID 至 2027 年底；固定可读 UUID）
+  //    + 语言租户追加订阅本地化 lab-management-<sfx>（若该应用存在）
+  const tenantAppRows = tenants.map((t, i) => [
+    `${TENANT_APP_ID_PREFIX}${i + 1}`, resolveId(t.id), DEFAULT_CLIENT_ID,
+    1, "2027-12-31T23:59:59Z", t.createdAt,
+  ]);
+  const localizedAppRows = [];
+  tenants.forEach((t, i) => {
+    const m = typeof t.tenantKey === "string" ? LOCALE_SUFFIX_RE.exec(t.tenantKey) : null;
+    if (!m) return;
+    const localizedClientId = `${DEFAULT_CLIENT_ID}-${m[1]}`;
+    if (!appClientIds.has(localizedClientId)) return;
+    localizedAppRows.push([
+      `00000000-0000-0000-0000-${TENANT_APP_LOCALE_FIRST_GROUP_PREFIX}${String(i + 1).padStart(10, "0")}`,
+      resolveId(t.id), localizedClientId,
+      1, "2027-12-31T23:59:59Z", t.createdAt,
+    ]);
+  });
+  const allTenantAppRows = [...tenantAppRows, ...localizedAppRows];
   await insertAll(
     "tenant_application",
     ["id", "tenant_id", "client_id", "status", "expire_time", "created_at"],
-    tenants.map((t, i) => [
-      `${TENANT_APP_ID_PREFIX}${i + 1}`, resolveId(t.id), DEFAULT_CLIENT_ID,
-      1, "2027-12-31T23:59:59Z", t.createdAt,
-    ]),
+    allTenantAppRows,
   );
-  console.log(`[seed-db] tenant_application: ${tenants.length}`);
+  console.log(
+    `[seed-db] tenant_application: ${allTenantAppRows.length}` +
+      (localizedAppRows.length ? ` (locale +${localizedAppRows.length})` : ""),
+  );
 
   // 7. sys_menu（parentId null→零 UUID；sys_menu.client_id = app clientId，业务 code 形）
   // fail-safe skip（ADR-0019 对齐，2026-09-16）：clientId 查不到对应 app 的菜单行
@@ -344,7 +425,7 @@ export async function seedDatabase(client, seeds) {
     sys_role_skipped: skippedRoles.length,
     tenant_member: memberships.length,
     tenant_member_role: memberRoleRows.length,
-    tenant_application: tenants.length,
+    tenant_application: allTenantAppRows.length,
     sys_menu: menuRows.length,
     sys_menu_skipped: skippedMenus.length,
     sys_role_menu: grantRows.length,
@@ -374,7 +455,7 @@ async function main() {
     await client.connect();
     console.log("[seed-db] 已连接。");
 
-    await seedDatabase(client, {
+    let seedSet = {
       tenants: loadJson("tenant.json"),
       users: loadJson("sys_user.json"),
       roles: loadJson("sys_role.json"),
@@ -382,7 +463,21 @@ async function main() {
       apps: loadJson("oauth_client.json"),
       menus: loadJson("sys_menu.json"),
       roleMenuGrants: loadJson("sys_role_menu.json"),
-    });
+    };
+    // i18n 加灌（2026-12-28 B 案）：非 *_test 库把 seeds-i18n 副本行按表追加
+    if (shouldIncludeI18n(DATABASE_URL)) {
+      const i18n = loadI18nSeedSet();
+      if (i18n) {
+        const before = i18nRowCount(seedSet);
+        seedSet = mergeI18nRows(seedSet, i18n);
+        console.log(
+          `[seed-db] i18n 加灌（非 test 库）：seeds-i18n +${i18nRowCount(seedSet) - before} 行`,
+        );
+      } else {
+        console.log("[seed-db] i18n 加灌跳过：seeds-i18n/ 不存在或为空");
+      }
+    }
+    await seedDatabase(client, seedSet);
 
     // ── 验证 count ────────────────────────────────────────────────────────────
     const tables = [

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-d00000000001",
+    "tenantId": "00000000-0000-0000-0000-000000000011",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "roleCode": "admin",
+    "roleName": "管理員",
+    "clientId": "lab-management-tw",
+    "isPreset": true,
+    "status": 1,
+    "description": null
+  },
+  {
+    "id": "00000000-0000-0000-0000-e00000000001",
+    "tenantId": "00000000-0000-0000-0000-000000000012",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "roleCode": "admin",
+    "roleName": "Administrator",
+    "clientId": "lab-management-en",
+    "isPreset": true,
+    "status": 1,
+    "description": null
+  },
+  {
+    "id": "00000000-0000-0000-0000-f00000000001",
+    "tenantId": "00000000-0000-0000-0000-000000000013",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "roleCode": "admin",
+    "roleName": "管理者",
+    "clientId": "lab-management-ja",
+    "isPreset": true,
+    "status": 1,
+    "description": null
+  },
+  {
+    "id": "00000000-0000-0000-0000-700000000001",
+    "tenantId": "00000000-0000-0000-0000-000000000014",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "roleCode": "admin",
+    "roleName": "Administrator",
+    "clientId": "lab-management-de",
+    "isPreset": true,
+    "status": 1,
+    "description": null
+  },
+  {
+    "id": "00000000-0000-0000-0000-800000000001",
+    "tenantId": "00000000-0000-0000-0000-000000000015",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "roleCode": "admin",
+    "roleName": "Administrador",
+    "clientId": "lab-management-es",
+    "isPreset": true,
+    "status": 1,
+    "description": null
+  }
+]

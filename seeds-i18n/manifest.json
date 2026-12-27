@@ -1,0 +1,44 @@
+{
+  "generated_by": "_work/2026-12-27-i18n-data/build-saas-seeds.mjs（2026-12-28 人裁 B 案）",
+  "note": "语言副本行专用目录：seeds/ 保持 base 口径；灌库侧 seed-db.mjs 仅对非 *_test 库按表追加本目录行",
+  "locales": [
+    "zh-TW",
+    "en",
+    "ja",
+    "de",
+    "es"
+  ],
+  "tables": [
+    {
+      "file": "tenant.json",
+      "count": 5
+    },
+    {
+      "file": "sys_role.json",
+      "count": 5
+    },
+    {
+      "file": "sys_user.json",
+      "count": 5
+    },
+    {
+      "file": "oauth_client.json",
+      "count": 20
+    },
+    {
+      "file": "sys_menu.json",
+      "count": 210
+    },
+    {
+      "file": "sys_role_menu.json",
+      "count": 5
+    },
+    {
+      "file": "tenant_member.json",
+      "count": 5
+    }
+  ],
+  "notes": [
+    "i18n 多语言种子（2026-12-28）：5 语言租户 acme-tw/en/ja/de/es（alice-<sfx> 账号，密码统一 dev123456）；oauth_client 全量应用复制 5 份（clientId 追加 -<sfx>）；sys_menu 全量 42 条复制 5 份；sys_role_menu 每个语言 admin 显式授予该语言全部 42 个菜单"
+  ]
+}
