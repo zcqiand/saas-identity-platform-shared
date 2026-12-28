@@ -250,4 +250,23 @@ describe("seed-db i18n 合并契约（2026-12-28 B 案）", () => {
   it("mergeI18nRows：i18n 出现 base 没有的表名 fail-fast 抛错（表名拼错即炸）", () => {
     expect(() => mergeI18nRows({ tenants: [] }, { tenatns: [] })).toThrow();
   });
+
+  it("loadI18nSeedSet：manifest.json 溯源件放行不炸，未知 .json 仍 fail-fast（2026-12-28 saas_dev 灌库实付）", async () => {
+    const { loadI18nSeedSet } = await import("../scripts/seed-db.mjs");
+    const { mkdtempSync, writeFileSync, rmSync } = await import("node:fs");
+    const { tmpdir } = await import("node:os");
+    const { join } = await import("node:path");
+    const dir = mkdtempSync(join(tmpdir(), "i18n-seed-"));
+    try {
+      writeFileSync(join(dir, "manifest.json"), '{"note":"provenance"}', "utf8");
+      writeFileSync(join(dir, "tenant.json"), JSON.stringify([{ tenantKey: "acme-en" }]), "utf8");
+      const set = loadI18nSeedSet(dir) as Record<string, unknown> | null;
+      expect(set).not.toBeNull();
+      expect(set!.tenants).toEqual([{ tenantKey: "acme-en" }]);
+      writeFileSync(join(dir, "unknown_table.json"), "[]", "utf8");
+      expect(() => loadI18nSeedSet(dir)).toThrow(/未知文件/);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
 });

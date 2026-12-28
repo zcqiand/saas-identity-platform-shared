@@ -124,16 +124,17 @@ const I18N_FILE_TO_KEY = {
   "sys_role_menu.json": "roleMenuGrants",
 };
 
-function loadI18nSeedSet() {
-  if (!existsSync(SEEDS_I18N_DIR)) return null;
+export function loadI18nSeedSet(dir = SEEDS_I18N_DIR) {
+  if (!existsSync(dir)) return null;
   const seedSet = {};
-  for (const file of readdirSync(SEEDS_I18N_DIR)) {
+  for (const file of readdirSync(dir)) {
     if (!file.endsWith(".json")) continue;
+    if (file === "manifest.json") continue; // 生成器溯源件，非数据行
     const key = I18N_FILE_TO_KEY[file];
     if (!key) {
       throw new Error(`[seed-db] seeds-i18n 存在未知文件（映射表须同步扩）: ${file}`);
     }
-    seedSet[key] = JSON.parse(readFileSync(resolve(SEEDS_I18N_DIR, file), "utf-8"));
+    seedSet[key] = JSON.parse(readFileSync(resolve(dir, file), "utf-8"));
   }
   return Object.keys(seedSet).length ? seedSet : null;
 }

@@ -143,3 +143,11 @@ export function mergeI18nRows<T extends Record<string, unknown[]>>(
   base: T,
   i18n: Record<string, unknown[]>,
 ): T;
+
+/**
+ * 读 seeds-i18n 目录为副本行集（键=I18N_FILE_TO_KEY 映射）；manifest.json
+ * 溯源件放行，未知 .json fail-fast 抛错。dir 可注入供测试。
+ */
+export function loadI18nSeedSet(
+  dir?: string,
+): Record<string, unknown[]> | null;
