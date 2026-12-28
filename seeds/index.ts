@@ -25,10 +25,10 @@ export const TENANT_IDS = {
 
 export const APP_IDS = {
   lab: _APPS[0].id,
-  erp: _APPS[1].id,
-  crm: _APPS[2].id,
+  // 2026-12-28 人裁：erp/crm 无实际应用承接，剔除（原 _APPS[1]/[2]，随
+  // sys_menu 14 条 + globex 14 菜单 grant 同批退役；manifest note 在案）
   // 2026-09-11 B 方案：saas-console 自身应用（first-party client，登录页 clientId 兜底）
-  saas: _APPS[3].id,
+  saas: _APPS[1].id,
 } as const;
 
 // MENU_IDS 派生自 menus.json（避免硬编码漂移）

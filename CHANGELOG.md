@@ -4,6 +4,7 @@
 
 ## [Unreleased]
 
+- feat(seeds): erp/crm 应用剔除（2026-12-28 人裁：无实际应用承接，redirect localhost:3010/3020 纯演示）——oauth_client 4→2、sys_menu 42→28、sys_role_menu 3→2（globex 14 菜单 grant 随退役）、manifest counts 同步、APP_IDS.erp/.crm 导出删除（全族零消费者实证）、seeds-i18n 再生零残留（apps 副本 20→10）；saas_dev 重灌达标 12 应用。消费仓回放：nextjs 钉数 2 处（app-switch 4→2、three-way grants 3→2）同批；react/vue 在途登录 i18n 批注意 apps 面已缩。
 - fix(seed-db): loadI18nSeedSet 放行 manifest.json 溯源件（dir 可注入）——saas_dev 灌库 fail-fast 实付：生成器独立 manifest 撞未知文件炸；TDD 回归测试 1 例；随批灌装 saas_dev 达标（24 应用/8 租户/5 语言 alice）。
 - feat(seeds): **i18n 种子分文件 B 案（2026-12-28 人裁）**——语言副本行退役混排进 `seeds/`（混排会冲全家族种子数量护栏与 CT 断言面），改住独立 `seeds-i18n/`：tenant/sys_user/sys_role/tenant_member/oauth_client/sys_menu/sys_role_menu 各 5 语副本（acme-tw/en/ja/de/es 租户 + alice-<sfx> 账号 + 应用/菜单/授权全量复制，密码统一 dev123456）+ 独立 manifest；生成器=`_work/2026-12-27-i18n-data/build-saas-seeds.mjs`（base 快照 + 五语 cache）。`seeds/` 保持 base 口径：数量护栏/CI/CT 数据面确定性零触碰。`scripts/seed-db.mjs` 增 `shouldIncludeI18n`（目标库名 *_test → false，dev/prod → true，无库名段 fail-fast 禁兜底）+ `mergeI18nRows`（副本行按表追加 base 之后、不就地污染入参、未知键炸）+ 语言租户订阅本地化应用（tenantKey `acme-<sfx>` → 追加 `lab-management-<sfx>` tenant_application 行）；CLI 主路径按库名分流加灌。TDD：`tests/seed-db.test.ts` 增 4 例契约（红证在案）+ `seed-db.d.mts` 两函数声明。兄弟仓同步清单：lab-management-system-shared（同款 mergeI18nTables）、saas-identity-platform-nextjs（seed-db.mjs 孪生镜像同批回放）。
 - chore(contract): **invitations 死模型清理（2026-12-15，0aa9bf7 op 退役收尾）**：

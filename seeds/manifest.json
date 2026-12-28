@@ -24,19 +24,19 @@
     {
       "file": "oauth_client.json",
       "type": "App[]",
-      "count": 4,
+      "count": 2,
       "note": "v0.4.0 M04 统一 (OAuth client + 菜单承载). lab(27 menus) + erp(7) + crm(7)。app id 用 backup 语义键 (lab-management/app-erp/app-crm)，不再 UUID；2026-09-11 B 方案 +saas-console（first-party client，登录页 clientId 兜底，无菜单）；2026-09-11 文件名对齐 DB 表名（用户裁定）"
     },
     {
       "file": "sys_menu.json",
       "type": "Menu[]",
-      "count": 42,
+      "count": 28,
       "note": "从 backup 全面导入：lab-management 27 条（含 5 个 group 容器：grp-res/grp-biz/grp-stat/grp-insp/grp-master）+ app-erp 7 条 + app-crm 7 条（新造）；2026-09-11 文件名对齐 DB 表名（用户裁定）；2026-11-18 count 41→42 随 dfd7f09 REQ-2026-042 T1 菜单洗链实面（该 commit 漏更 manifest，三方对齐门红在库）"
     },
     {
       "file": "sys_role_menu.json",
       "type": "RoleMenuGrant[]",
-      "count": 3,
+      "count": 2,
       "note": "tenant-scoped. acme admin 看 lab 全部 27 个菜单；globex admin 看 erp + crm 全部 14 个；TypeSpec V008 补 tenantId 字段；2026-09-11 文件名对齐 DB 表名（用户裁定）"
     },
     {
@@ -53,6 +53,7 @@
     "backup 字段映射：sort→sortOrder、enabled(true→active, false→disabled)、无 path → group type、有 path → page type。",
     "role-menu-grants.json 更新为按 app 分配：acme admin 看 lab-management 全部；globex admin 看 app-erp + app-crm。",
     "时间戳统一为 ISO 字符串（Z 后缀 UTC），未做时区转换。",
-    "roleMenuGrants 引用 menu id（语义键如 m-lab-dash），FK 完整性由 fixtures.test.ts 守门。"
+    "roleMenuGrants 引用 menu id（语义键如 m-lab-dash），FK 完整性由 fixtures.test.ts 守门。",
+    "2026-12-28 人裁：erp/crm 应用剔除（无实际应用承接，redirect localhost:3010/3020 纯演示）——oauth_client 4→2、sys_menu 42→28（erp 7 + crm 7 退役）、sys_role_menu 3→2（globex admin 14 菜单 grant 随退役）；APP_IDS.erp/.crm 导出同批删除；语言副本行随 seeds-i18n 再生同批缩面。"
   ]
 }

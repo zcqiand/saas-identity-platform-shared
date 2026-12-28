@@ -340,188 +340,6 @@
   {
     "id": "00000000-0000-0000-0000-940000000027",
     "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "儀表板"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000028",
-    "parentId": null,
-    "path": "purchase",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "採購管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000029",
-    "parentId": null,
-    "path": "sales",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "銷售管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000030",
-    "parentId": null,
-    "path": "inventory",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "庫存管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000031",
-    "parentId": null,
-    "path": "production",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "生產計畫"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000032",
-    "parentId": null,
-    "path": "finance",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "財務管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000033",
-    "parentId": null,
-    "path": "settings",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000002",
-    "title": "系統設定"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000034",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "儀表板"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000035",
-    "parentId": null,
-    "path": "customers",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "客戶管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000036",
-    "parentId": null,
-    "path": "leads",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "銷售線索"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000037",
-    "parentId": null,
-    "path": "opportunities",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "商機管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000038",
-    "parentId": null,
-    "path": "contacts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "聯絡人"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000039",
-    "parentId": null,
-    "path": "followups",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "跟進記錄"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000040",
-    "parentId": null,
-    "path": "sales-reports",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "銷售報表"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000041",
-    "parentId": null,
     "path": null,
     "icon": null,
     "type": "directory",
@@ -533,8 +351,8 @@
     "title": "資源管理"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000042",
-    "parentId": "00000000-0000-0000-0000-940000000041",
+    "id": "00000000-0000-0000-0000-940000000028",
+    "parentId": "00000000-0000-0000-0000-940000000027",
     "path": "contracts",
     "icon": null,
     "type": "menu",
@@ -546,8 +364,372 @@
     "title": "合約管理"
   },
   {
+    "id": "00000000-0000-0000-0000-940000000029",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "report-names",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 5,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Report name"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000030",
+    "parentId": "00000000-0000-0000-0000-940000000052",
+    "path": "summary",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Statistical summary"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000031",
+    "parentId": "00000000-0000-0000-0000-940000000053",
+    "path": "inspection-specialties",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Testing specialty"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000032",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "receipts",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Sample reception management"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000033",
+    "parentId": null,
+    "path": "dashboard",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Dashboard"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000034",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "param-interfaces",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 7,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Parameter interface"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000035",
+    "parentId": "00000000-0000-0000-0000-940000000053",
+    "path": "inspection-objects",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 2,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Testing item"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000036",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "task-assignment",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 2,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Task assignment"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000037",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "data-entry",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 3,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Data entry"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000038",
+    "parentId": "00000000-0000-0000-0000-940000000053",
+    "path": "inspection-parameters",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 3,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Testing parameter"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000039",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "models",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Model maintenance"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000040",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "report-review",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 4,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Report review"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000041",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "specifications",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 2,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Specification maintenance"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000042",
+    "parentId": "00000000-0000-0000-0000-940000000053",
+    "path": "inspection-standards",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 4,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Testing standard"
+  },
+  {
     "id": "00000000-0000-0000-0000-940000000043",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "grades",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 3,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Grade maintenance"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000044",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "report-approve",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 5,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Report approval"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000045",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "report-issue",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 6,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Report issuance"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000046",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "brands",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 4,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Grade maintenance"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000047",
+    "parentId": "00000000-0000-0000-0000-940000000051",
+    "path": "report-archive",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 7,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Report archiving"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000048",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "inspection-calculation-methods",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 8,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Calculation method"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000049",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "inspection-technical-requirements",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 9,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Technical requirements"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000050",
+    "parentId": "00000000-0000-0000-0000-940000000054",
+    "path": "specimen-interfaces",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 6,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Sample interface"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000051",
+    "parentId": null,
+    "path": null,
+    "icon": null,
+    "type": "directory",
+    "sortOrder": 20,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Testing process management"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000052",
+    "parentId": null,
+    "path": null,
+    "icon": null,
+    "type": "directory",
+    "sortOrder": 30,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Statistical reports"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000053",
+    "parentId": null,
+    "path": null,
+    "icon": null,
+    "type": "directory",
+    "sortOrder": 40,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Testing capability"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000054",
+    "parentId": null,
+    "path": null,
+    "icon": null,
+    "type": "directory",
+    "sortOrder": 50,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Basic data"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000055",
+    "parentId": null,
+    "path": null,
+    "icon": null,
+    "type": "directory",
+    "sortOrder": 15,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Resource management"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000056",
+    "parentId": "00000000-0000-0000-0000-940000000055",
+    "path": "contracts",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000003",
+    "title": "Contract management"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000057",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "report-names",
     "icon": null,
     "type": "menu",
@@ -556,11 +738,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Report name"
+    "title": "報告書名"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000044",
-    "parentId": "00000000-0000-0000-0000-940000000066",
+    "id": "00000000-0000-0000-0000-940000000058",
+    "parentId": "00000000-0000-0000-0000-940000000080",
     "path": "summary",
     "icon": null,
     "type": "menu",
@@ -569,11 +751,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Statistical summary"
+    "title": "統計集計"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000045",
-    "parentId": "00000000-0000-0000-0000-940000000067",
+    "id": "00000000-0000-0000-0000-940000000059",
+    "parentId": "00000000-0000-0000-0000-940000000081",
     "path": "inspection-specialties",
     "icon": null,
     "type": "menu",
@@ -582,11 +764,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Testing specialty"
+    "title": "試験専項"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000046",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000060",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "receipts",
     "icon": null,
     "type": "menu",
@@ -595,10 +777,10 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Sample reception management"
+    "title": "受付管理"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000047",
+    "id": "00000000-0000-0000-0000-940000000061",
     "parentId": null,
     "path": "dashboard",
     "icon": null,
@@ -608,11 +790,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Dashboard"
+    "title": "ダッシュボード"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000048",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000062",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "param-interfaces",
     "icon": null,
     "type": "menu",
@@ -621,11 +803,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Parameter interface"
+    "title": "パラメータ画面"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000049",
-    "parentId": "00000000-0000-0000-0000-940000000067",
+    "id": "00000000-0000-0000-0000-940000000063",
+    "parentId": "00000000-0000-0000-0000-940000000081",
     "path": "inspection-objects",
     "icon": null,
     "type": "menu",
@@ -634,11 +816,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Testing item"
+    "title": "試験項目"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000050",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000064",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "task-assignment",
     "icon": null,
     "type": "menu",
@@ -647,11 +829,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Task assignment"
+    "title": "業務割当"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000051",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000065",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "data-entry",
     "icon": null,
     "type": "menu",
@@ -660,11 +842,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Data entry"
+    "title": "データ入力"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000052",
-    "parentId": "00000000-0000-0000-0000-940000000067",
+    "id": "00000000-0000-0000-0000-940000000066",
+    "parentId": "00000000-0000-0000-0000-940000000081",
     "path": "inspection-parameters",
     "icon": null,
     "type": "menu",
@@ -673,11 +855,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Testing parameter"
+    "title": "試験パラメータ"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000053",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000067",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "models",
     "icon": null,
     "type": "menu",
@@ -686,11 +868,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Model maintenance"
+    "title": "型番保守"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000054",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000068",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "report-review",
     "icon": null,
     "type": "menu",
@@ -699,11 +881,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Report review"
+    "title": "報告審査"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000055",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000069",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "specifications",
     "icon": null,
     "type": "menu",
@@ -712,11 +894,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Specification maintenance"
+    "title": "規格保守"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000056",
-    "parentId": "00000000-0000-0000-0000-940000000067",
+    "id": "00000000-0000-0000-0000-940000000070",
+    "parentId": "00000000-0000-0000-0000-940000000081",
     "path": "inspection-standards",
     "icon": null,
     "type": "menu",
@@ -725,11 +907,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Testing standard"
+    "title": "試験規格"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000057",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000071",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "grades",
     "icon": null,
     "type": "menu",
@@ -738,11 +920,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Grade maintenance"
+    "title": "等級保守"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000058",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000072",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "report-approve",
     "icon": null,
     "type": "menu",
@@ -751,11 +933,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Report approval"
+    "title": "報告承認"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000059",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000073",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "report-issue",
     "icon": null,
     "type": "menu",
@@ -764,11 +946,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Report issuance"
+    "title": "報告発行"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000060",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000074",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "brands",
     "icon": null,
     "type": "menu",
@@ -777,11 +959,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Grade maintenance"
+    "title": "牌号保守"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000061",
-    "parentId": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000075",
+    "parentId": "00000000-0000-0000-0000-940000000079",
     "path": "report-archive",
     "icon": null,
     "type": "menu",
@@ -790,11 +972,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Report archiving"
+    "title": "報告書アーカイブ"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000062",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000076",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "inspection-calculation-methods",
     "icon": null,
     "type": "menu",
@@ -803,11 +985,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Calculation method"
+    "title": "計算方法"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000063",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000077",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "inspection-technical-requirements",
     "icon": null,
     "type": "menu",
@@ -816,11 +998,11 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Technical requirements"
+    "title": "技術要求"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000064",
-    "parentId": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000078",
+    "parentId": "00000000-0000-0000-0000-940000000082",
     "path": "specimen-interfaces",
     "icon": null,
     "type": "menu",
@@ -829,10 +1011,10 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Sample interface"
+    "title": "試料インターフェース"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000065",
+    "id": "00000000-0000-0000-0000-940000000079",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -842,10 +1024,10 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Testing process management"
+    "title": "実験過程管理"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000066",
+    "id": "00000000-0000-0000-0000-940000000080",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -855,10 +1037,10 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Statistical reports"
+    "title": "統計レポート"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000067",
+    "id": "00000000-0000-0000-0000-940000000081",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -868,10 +1050,10 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Testing capability"
+    "title": "試験能力"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000068",
+    "id": "00000000-0000-0000-0000-940000000082",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -881,189 +1063,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Basic data"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000069",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "Dashboard"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000070",
-    "parentId": null,
-    "path": "purchase",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "Procurement management"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000071",
-    "parentId": null,
-    "path": "sales",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "Sales management"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000072",
-    "parentId": null,
-    "path": "inventory",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "Inventory management"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000073",
-    "parentId": null,
-    "path": "production",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "Production planning"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000074",
-    "parentId": null,
-    "path": "finance",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "Financial management"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000075",
-    "parentId": null,
-    "path": "settings",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000006",
-    "title": "System settings"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000076",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Dashboard"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000077",
-    "parentId": null,
-    "path": "customers",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Customer management"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000078",
-    "parentId": null,
-    "path": "leads",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Sales leads"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000079",
-    "parentId": null,
-    "path": "opportunities",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Opportunity management"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000080",
-    "parentId": null,
-    "path": "contacts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Contact person"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000081",
-    "parentId": null,
-    "path": "followups",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Follow-up records"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000082",
-    "parentId": null,
-    "path": "sales-reports",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000007",
-    "title": "Sales reports"
+    "title": "基礎データ"
   },
   {
     "id": "00000000-0000-0000-0000-940000000083",
@@ -1076,7 +1076,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Resource management"
+    "title": "リソース管理"
   },
   {
     "id": "00000000-0000-0000-0000-940000000084",
@@ -1089,7 +1089,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000005",
-    "title": "Contract management"
+    "title": "契約管理"
   },
   {
     "id": "00000000-0000-0000-0000-940000000085",
@@ -1101,8 +1101,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "報告書名"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Berichtsname"
   },
   {
     "id": "00000000-0000-0000-0000-940000000086",
@@ -1114,8 +1114,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "統計集計"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Statistische Zusammenfassung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000087",
@@ -1127,8 +1127,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "試験専項"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Prüf-Fachbereich"
   },
   {
     "id": "00000000-0000-0000-0000-940000000088",
@@ -1140,8 +1140,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "受付管理"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Probenannahme-Verwaltung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000089",
@@ -1153,8 +1153,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "ダッシュボード"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Dashboard"
   },
   {
     "id": "00000000-0000-0000-0000-940000000090",
@@ -1166,8 +1166,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "パラメータ画面"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Parameteroberfläche"
   },
   {
     "id": "00000000-0000-0000-0000-940000000091",
@@ -1179,8 +1179,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "試験項目"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Prüfposition"
   },
   {
     "id": "00000000-0000-0000-0000-940000000092",
@@ -1192,8 +1192,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "業務割当"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Aufgabenplanung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000093",
@@ -1205,8 +1205,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "データ入力"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Dateneingabe"
   },
   {
     "id": "00000000-0000-0000-0000-940000000094",
@@ -1218,8 +1218,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "試験パラメータ"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Prüfparameter"
   },
   {
     "id": "00000000-0000-0000-0000-940000000095",
@@ -1231,8 +1231,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "型番保守"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Typenpflege"
   },
   {
     "id": "00000000-0000-0000-0000-940000000096",
@@ -1244,8 +1244,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "報告審査"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Berichtsprüfung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000097",
@@ -1257,8 +1257,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "規格保守"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Spezifikationspflege"
   },
   {
     "id": "00000000-0000-0000-0000-940000000098",
@@ -1270,8 +1270,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "試験規格"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Prüfnorm"
   },
   {
     "id": "00000000-0000-0000-0000-940000000099",
@@ -1283,8 +1283,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "等級保守"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Klassenpflege"
   },
   {
     "id": "00000000-0000-0000-0000-940000000100",
@@ -1296,8 +1296,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "報告承認"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Berichtsgenehmigung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000101",
@@ -1309,8 +1309,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "報告発行"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Berichtsausgabe"
   },
   {
     "id": "00000000-0000-0000-0000-940000000102",
@@ -1322,8 +1322,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "牌号保守"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Sortenpflege"
   },
   {
     "id": "00000000-0000-0000-0000-940000000103",
@@ -1335,8 +1335,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "報告書アーカイブ"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Berichtsarchivierung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000104",
@@ -1348,8 +1348,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "計算方法"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Berechnungsmethode"
   },
   {
     "id": "00000000-0000-0000-0000-940000000105",
@@ -1361,8 +1361,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "技術要求"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Technische Anforderung"
   },
   {
     "id": "00000000-0000-0000-0000-940000000106",
@@ -1374,8 +1374,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "試料インターフェース"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Probenoberfläche"
   },
   {
     "id": "00000000-0000-0000-0000-940000000107",
@@ -1387,8 +1387,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "実験過程管理"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Verwaltung des Versuchsablaufs"
   },
   {
     "id": "00000000-0000-0000-0000-940000000108",
@@ -1400,8 +1400,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "統計レポート"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Statistikberichte"
   },
   {
     "id": "00000000-0000-0000-0000-940000000109",
@@ -1413,8 +1413,8 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "試験能力"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Prüfkompetenz"
   },
   {
     "id": "00000000-0000-0000-0000-940000000110",
@@ -1426,285 +1426,103 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "基礎データ"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Stammdaten"
   },
   {
     "id": "00000000-0000-0000-0000-940000000111",
     "parentId": null,
-    "path": "dashboard",
+    "path": null,
+    "icon": null,
+    "type": "directory",
+    "sortOrder": 15,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Ressourcenverwaltung"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000112",
+    "parentId": "00000000-0000-0000-0000-940000000111",
+    "path": "contracts",
     "icon": null,
     "type": "menu",
     "sortOrder": 1,
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "ダッシュボード"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000112",
-    "parentId": null,
-    "path": "purchase",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "購買管理"
+    "clientId": "22222222-2222-2222-2222-000000000007",
+    "title": "Vertragsmanagement"
   },
   {
     "id": "00000000-0000-0000-0000-940000000113",
-    "parentId": null,
-    "path": "sales",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "販売管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000114",
-    "parentId": null,
-    "path": "inventory",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "在庫管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000115",
-    "parentId": null,
-    "path": "production",
+    "parentId": "00000000-0000-0000-0000-940000000138",
+    "path": "report-names",
     "icon": null,
     "type": "menu",
     "sortOrder": 5,
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "生産計画"
+    "clientId": "22222222-2222-2222-2222-000000000009",
+    "title": "Nombre del informe"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000116",
-    "parentId": null,
-    "path": "finance",
+    "id": "00000000-0000-0000-0000-940000000114",
+    "parentId": "00000000-0000-0000-0000-940000000136",
+    "path": "summary",
     "icon": null,
     "type": "menu",
-    "sortOrder": 6,
+    "sortOrder": 1,
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "財務管理"
+    "clientId": "22222222-2222-2222-2222-000000000009",
+    "title": "Resumen estadístico"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000115",
+    "parentId": "00000000-0000-0000-0000-940000000137",
+    "path": "inspection-specialties",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000009",
+    "title": "Ensayo especial"
+  },
+  {
+    "id": "00000000-0000-0000-0000-940000000116",
+    "parentId": "00000000-0000-0000-0000-940000000135",
+    "path": "receipts",
+    "icon": null,
+    "type": "menu",
+    "sortOrder": 1,
+    "status": 1,
+    "createdAt": "2026-12-28T00:00:00Z",
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "clientId": "22222222-2222-2222-2222-000000000009",
+    "title": "Gestión de recepción de muestras"
   },
   {
     "id": "00000000-0000-0000-0000-940000000117",
     "parentId": null,
-    "path": "settings",
+    "path": "dashboard",
     "icon": null,
     "type": "menu",
-    "sortOrder": 7,
+    "sortOrder": 1,
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000010",
-    "title": "システム設定"
+    "clientId": "22222222-2222-2222-2222-000000000009",
+    "title": "Panel de control"
   },
   {
     "id": "00000000-0000-0000-0000-940000000118",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "ダッシュボード"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000119",
-    "parentId": null,
-    "path": "customers",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "顧客管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000120",
-    "parentId": null,
-    "path": "leads",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "販売リード"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000121",
-    "parentId": null,
-    "path": "opportunities",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "商談管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000122",
-    "parentId": null,
-    "path": "contacts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "担当者"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000123",
-    "parentId": null,
-    "path": "followups",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "フォロー記録"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000124",
-    "parentId": null,
-    "path": "sales-reports",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000011",
-    "title": "販売レポート"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000125",
-    "parentId": null,
-    "path": null,
-    "icon": null,
-    "type": "directory",
-    "sortOrder": 15,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "リソース管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000126",
-    "parentId": "00000000-0000-0000-0000-940000000125",
-    "path": "contracts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000009",
-    "title": "契約管理"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000127",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "report-names",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Berichtsname"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000128",
-    "parentId": "00000000-0000-0000-0000-940000000150",
-    "path": "summary",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Statistische Zusammenfassung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000129",
-    "parentId": "00000000-0000-0000-0000-940000000151",
-    "path": "inspection-specialties",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Prüf-Fachbereich"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000130",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "receipts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Probenannahme-Verwaltung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000131",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Dashboard"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000132",
-    "parentId": "00000000-0000-0000-0000-940000000152",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "param-interfaces",
     "icon": null,
     "type": "menu",
@@ -1712,558 +1530,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Parameteroberfläche"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000133",
-    "parentId": "00000000-0000-0000-0000-940000000151",
-    "path": "inspection-objects",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Prüfposition"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000134",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "task-assignment",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Aufgabenplanung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000135",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "data-entry",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Dateneingabe"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000136",
-    "parentId": "00000000-0000-0000-0000-940000000151",
-    "path": "inspection-parameters",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Prüfparameter"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000137",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "models",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Typenpflege"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000138",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "report-review",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Berichtsprüfung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000139",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "specifications",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Spezifikationspflege"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000140",
-    "parentId": "00000000-0000-0000-0000-940000000151",
-    "path": "inspection-standards",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Prüfnorm"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000141",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "grades",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Klassenpflege"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000142",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "report-approve",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Berichtsgenehmigung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000143",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "report-issue",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Berichtsausgabe"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000144",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "brands",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Sortenpflege"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000145",
-    "parentId": "00000000-0000-0000-0000-940000000149",
-    "path": "report-archive",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Berichtsarchivierung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000146",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "inspection-calculation-methods",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 8,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Berechnungsmethode"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000147",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "inspection-technical-requirements",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 9,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Technische Anforderung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000148",
-    "parentId": "00000000-0000-0000-0000-940000000152",
-    "path": "specimen-interfaces",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Probenoberfläche"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000149",
-    "parentId": null,
-    "path": null,
-    "icon": null,
-    "type": "directory",
-    "sortOrder": 20,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Verwaltung des Versuchsablaufs"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000150",
-    "parentId": null,
-    "path": null,
-    "icon": null,
-    "type": "directory",
-    "sortOrder": 30,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Statistikberichte"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000151",
-    "parentId": null,
-    "path": null,
-    "icon": null,
-    "type": "directory",
-    "sortOrder": 40,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Prüfkompetenz"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000152",
-    "parentId": null,
-    "path": null,
-    "icon": null,
-    "type": "directory",
-    "sortOrder": 50,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Stammdaten"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000153",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Dashboard"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000154",
-    "parentId": null,
-    "path": "purchase",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Einkaufsmanagement"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000155",
-    "parentId": null,
-    "path": "sales",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Vertriebsmanagement"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000156",
-    "parentId": null,
-    "path": "inventory",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Lagerverwaltung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000157",
-    "parentId": null,
-    "path": "production",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Produktionsplanung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000158",
-    "parentId": null,
-    "path": "finance",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Finanzmanagement"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000159",
-    "parentId": null,
-    "path": "settings",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000014",
-    "title": "Systemeinstellungen"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000160",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Dashboard"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000161",
-    "parentId": null,
-    "path": "customers",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Kundenverwaltung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000162",
-    "parentId": null,
-    "path": "leads",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Vertriebsleads"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000163",
-    "parentId": null,
-    "path": "opportunities",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Chancenmanagement"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000164",
-    "parentId": null,
-    "path": "contacts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Ansprechpartner"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000165",
-    "parentId": null,
-    "path": "followups",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Nachfassprotokolle"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000166",
-    "parentId": null,
-    "path": "sales-reports",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000015",
-    "title": "Vertriebsberichte"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000167",
-    "parentId": null,
-    "path": null,
-    "icon": null,
-    "type": "directory",
-    "sortOrder": 15,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Ressourcenverwaltung"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000168",
-    "parentId": "00000000-0000-0000-0000-940000000167",
-    "path": "contracts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000013",
-    "title": "Vertragsmanagement"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000169",
-    "parentId": "00000000-0000-0000-0000-940000000194",
-    "path": "report-names",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
-    "title": "Nombre del informe"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000170",
-    "parentId": "00000000-0000-0000-0000-940000000192",
-    "path": "summary",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
-    "title": "Resumen estadístico"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000171",
-    "parentId": "00000000-0000-0000-0000-940000000193",
-    "path": "inspection-specialties",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
-    "title": "Ensayo especial"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000172",
-    "parentId": "00000000-0000-0000-0000-940000000191",
-    "path": "receipts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
-    "title": "Gestión de recepción de muestras"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000173",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
-    "title": "Panel de control"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000174",
-    "parentId": "00000000-0000-0000-0000-940000000194",
-    "path": "param-interfaces",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Interfaz de parámetros"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000175",
-    "parentId": "00000000-0000-0000-0000-940000000193",
+    "id": "00000000-0000-0000-0000-940000000119",
+    "parentId": "00000000-0000-0000-0000-940000000137",
     "path": "inspection-objects",
     "icon": null,
     "type": "menu",
@@ -2271,12 +1543,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Ítem de ensayo"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000176",
-    "parentId": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000120",
+    "parentId": "00000000-0000-0000-0000-940000000135",
     "path": "task-assignment",
     "icon": null,
     "type": "menu",
@@ -2284,12 +1556,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Asignación de tareas"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000177",
-    "parentId": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000121",
+    "parentId": "00000000-0000-0000-0000-940000000135",
     "path": "data-entry",
     "icon": null,
     "type": "menu",
@@ -2297,12 +1569,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Ingreso de datos"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000178",
-    "parentId": "00000000-0000-0000-0000-940000000193",
+    "id": "00000000-0000-0000-0000-940000000122",
+    "parentId": "00000000-0000-0000-0000-940000000137",
     "path": "inspection-parameters",
     "icon": null,
     "type": "menu",
@@ -2310,12 +1582,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Parámetro de ensayo"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000179",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000123",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "models",
     "icon": null,
     "type": "menu",
@@ -2323,12 +1595,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Mantenimiento de modelos"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000180",
-    "parentId": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000124",
+    "parentId": "00000000-0000-0000-0000-940000000135",
     "path": "report-review",
     "icon": null,
     "type": "menu",
@@ -2336,12 +1608,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Revisión de informes"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000181",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000125",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "specifications",
     "icon": null,
     "type": "menu",
@@ -2349,12 +1621,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Mantenimiento de especificaciones"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000182",
-    "parentId": "00000000-0000-0000-0000-940000000193",
+    "id": "00000000-0000-0000-0000-940000000126",
+    "parentId": "00000000-0000-0000-0000-940000000137",
     "path": "inspection-standards",
     "icon": null,
     "type": "menu",
@@ -2362,12 +1634,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Norma de ensayo"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000183",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000127",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "grades",
     "icon": null,
     "type": "menu",
@@ -2375,12 +1647,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Mantenimiento de grados"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000184",
-    "parentId": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000128",
+    "parentId": "00000000-0000-0000-0000-940000000135",
     "path": "report-approve",
     "icon": null,
     "type": "menu",
@@ -2388,12 +1660,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Aprobación de informes"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000185",
-    "parentId": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000129",
+    "parentId": "00000000-0000-0000-0000-940000000135",
     "path": "report-issue",
     "icon": null,
     "type": "menu",
@@ -2401,12 +1673,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Distribución de informes"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000186",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000130",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "brands",
     "icon": null,
     "type": "menu",
@@ -2414,12 +1686,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Mantenimiento de grados"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000187",
-    "parentId": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000131",
+    "parentId": "00000000-0000-0000-0000-940000000135",
     "path": "report-archive",
     "icon": null,
     "type": "menu",
@@ -2427,12 +1699,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Archivo de informes"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000188",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000132",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "inspection-calculation-methods",
     "icon": null,
     "type": "menu",
@@ -2440,12 +1712,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Método de cálculo"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000189",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000133",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "inspection-technical-requirements",
     "icon": null,
     "type": "menu",
@@ -2453,12 +1725,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Requisitos técnicos"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000190",
-    "parentId": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000134",
+    "parentId": "00000000-0000-0000-0000-940000000138",
     "path": "specimen-interfaces",
     "icon": null,
     "type": "menu",
@@ -2466,11 +1738,11 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Interfaz de muestras"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000191",
+    "id": "00000000-0000-0000-0000-940000000135",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -2479,11 +1751,11 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Gestión del proceso de experimentación"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000192",
+    "id": "00000000-0000-0000-0000-940000000136",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -2492,11 +1764,11 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Informes estadísticos"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000193",
+    "id": "00000000-0000-0000-0000-940000000137",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -2505,11 +1777,11 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Capacidad de ensayo"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000194",
+    "id": "00000000-0000-0000-0000-940000000138",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -2518,193 +1790,11 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Datos básicos"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000195",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Panel de control"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000196",
-    "parentId": null,
-    "path": "purchase",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Gestión de compras"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000197",
-    "parentId": null,
-    "path": "sales",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Gestión de ventas"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000198",
-    "parentId": null,
-    "path": "inventory",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Gestión de inventario"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000199",
-    "parentId": null,
-    "path": "production",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Plan de producción"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000200",
-    "parentId": null,
-    "path": "finance",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Gestión financiera"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000201",
-    "parentId": null,
-    "path": "settings",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000018",
-    "title": "Configuración del sistema"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000202",
-    "parentId": null,
-    "path": "dashboard",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 1,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Panel de control"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000203",
-    "parentId": null,
-    "path": "customers",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 2,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Gestión de clientes"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000204",
-    "parentId": null,
-    "path": "leads",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 3,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Oportunidades de venta"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000205",
-    "parentId": null,
-    "path": "opportunities",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 4,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Gestión de oportunidades de negocio"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000206",
-    "parentId": null,
-    "path": "contacts",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 5,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Persona de contacto"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000207",
-    "parentId": null,
-    "path": "followups",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 6,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Registros de seguimiento"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000208",
-    "parentId": null,
-    "path": "sales-reports",
-    "icon": null,
-    "type": "menu",
-    "sortOrder": 7,
-    "status": 1,
-    "createdAt": "2026-12-28T00:00:00Z",
-    "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000019",
-    "title": "Informes de ventas"
-  },
-  {
-    "id": "00000000-0000-0000-0000-940000000209",
+    "id": "00000000-0000-0000-0000-940000000139",
     "parentId": null,
     "path": null,
     "icon": null,
@@ -2713,12 +1803,12 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Gestión de recursos"
   },
   {
-    "id": "00000000-0000-0000-0000-940000000210",
-    "parentId": "00000000-0000-0000-0000-940000000209",
+    "id": "00000000-0000-0000-0000-940000000140",
+    "parentId": "00000000-0000-0000-0000-940000000139",
     "path": "contracts",
     "icon": null,
     "type": "menu",
@@ -2726,7 +1816,7 @@
     "status": 1,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientId": "22222222-2222-2222-2222-000000000017",
+    "clientId": "22222222-2222-2222-2222-000000000009",
     "title": "Gestión de contratos"
   }
 ]
