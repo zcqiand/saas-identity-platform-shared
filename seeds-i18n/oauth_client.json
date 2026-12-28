@@ -88,7 +88,7 @@
     "isFirstParty": true,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientName": "Construction Engineering Laboratory Management System"
+    "clientName": "Construction Lab Management"
   },
   {
     "id": "22222222-2222-2222-2222-000000000004",
@@ -115,7 +115,7 @@
     "isFirstParty": true,
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
-    "clientName": "SaaS Console"
+    "clientName": "SaaS Identity Platform"
   },
   {
     "id": "22222222-2222-2222-2222-000000000005",

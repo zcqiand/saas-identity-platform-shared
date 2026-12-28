@@ -374,7 +374,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Report name"
+    "title": "Report Names"
   },
   {
     "id": "00000000-0000-0000-0000-940000000030",
@@ -387,7 +387,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Statistical summary"
+    "title": "Summary"
   },
   {
     "id": "00000000-0000-0000-0000-940000000031",
@@ -400,7 +400,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Testing specialty"
+    "title": "Test Specialties"
   },
   {
     "id": "00000000-0000-0000-0000-940000000032",
@@ -413,7 +413,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Sample reception management"
+    "title": "Sample Receipts"
   },
   {
     "id": "00000000-0000-0000-0000-940000000033",
@@ -439,7 +439,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Parameter interface"
+    "title": "Param Interfaces"
   },
   {
     "id": "00000000-0000-0000-0000-940000000035",
@@ -452,7 +452,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Testing item"
+    "title": "Test Objects"
   },
   {
     "id": "00000000-0000-0000-0000-940000000036",
@@ -465,7 +465,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Task assignment"
+    "title": "Task Assignment"
   },
   {
     "id": "00000000-0000-0000-0000-940000000037",
@@ -478,7 +478,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Data entry"
+    "title": "Data Entry"
   },
   {
     "id": "00000000-0000-0000-0000-940000000038",
@@ -491,7 +491,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Testing parameter"
+    "title": "Test Parameters"
   },
   {
     "id": "00000000-0000-0000-0000-940000000039",
@@ -504,7 +504,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Model maintenance"
+    "title": "Models"
   },
   {
     "id": "00000000-0000-0000-0000-940000000040",
@@ -517,7 +517,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Report review"
+    "title": "Report Review"
   },
   {
     "id": "00000000-0000-0000-0000-940000000041",
@@ -530,7 +530,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Specification maintenance"
+    "title": "Specifications"
   },
   {
     "id": "00000000-0000-0000-0000-940000000042",
@@ -543,7 +543,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Testing standard"
+    "title": "Test Standards"
   },
   {
     "id": "00000000-0000-0000-0000-940000000043",
@@ -556,7 +556,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Grade maintenance"
+    "title": "Grades"
   },
   {
     "id": "00000000-0000-0000-0000-940000000044",
@@ -569,7 +569,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Report approval"
+    "title": "Report Approval"
   },
   {
     "id": "00000000-0000-0000-0000-940000000045",
@@ -582,7 +582,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Report issuance"
+    "title": "Report Issuance"
   },
   {
     "id": "00000000-0000-0000-0000-940000000046",
@@ -595,7 +595,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Grade maintenance"
+    "title": "Brands"
   },
   {
     "id": "00000000-0000-0000-0000-940000000047",
@@ -608,7 +608,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Report archiving"
+    "title": "Report Archive"
   },
   {
     "id": "00000000-0000-0000-0000-940000000048",
@@ -621,7 +621,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Calculation method"
+    "title": "Calculation Methods"
   },
   {
     "id": "00000000-0000-0000-0000-940000000049",
@@ -634,7 +634,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Technical requirements"
+    "title": "Technical Requirements"
   },
   {
     "id": "00000000-0000-0000-0000-940000000050",
@@ -647,7 +647,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Sample interface"
+    "title": "Specimen Interfaces"
   },
   {
     "id": "00000000-0000-0000-0000-940000000051",
@@ -660,7 +660,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Testing process management"
+    "title": "Lab Process"
   },
   {
     "id": "00000000-0000-0000-0000-940000000052",
@@ -673,7 +673,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Statistical reports"
+    "title": "Statistics"
   },
   {
     "id": "00000000-0000-0000-0000-940000000053",
@@ -686,7 +686,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Testing capability"
+    "title": "Test Capability"
   },
   {
     "id": "00000000-0000-0000-0000-940000000054",
@@ -699,7 +699,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Basic data"
+    "title": "Master Data"
   },
   {
     "id": "00000000-0000-0000-0000-940000000055",
@@ -712,7 +712,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Resource management"
+    "title": "Resources"
   },
   {
     "id": "00000000-0000-0000-0000-940000000056",
@@ -725,7 +725,7 @@
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
     "clientId": "22222222-2222-2222-2222-000000000003",
-    "title": "Contract management"
+    "title": "Contracts"
   },
   {
     "id": "00000000-0000-0000-0000-940000000057",
