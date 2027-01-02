@@ -1,25 +1,34 @@
 {
-  "current_task": "tenant 两态收敛批收官（2026-12-05，ADR-0057，commit 0bdc4b7）",
+  "schema": 1,
+  "project": "saas-identity-platform-shared",
+  "updated_at": "2026-12-28",
+  "current_task": "i18n B 案（ff07347）+ erp/crm 剔除（62eec23/cc7e9a4）双收官；seed-db loadI18nSeedSet 导出修复同批",
   "done": [
-    "0bdc4b7：scripts/seed-db.mjs 加 tenantStatusToSmallint（suspended→0/active→1/数字透传）+ tenant 行换用 + .d.mts 声明 + seed-db.test.ts 两态正典 describe（红先：phase --to red 手动入红→L4 红证→--to green）；通用 statusToSmallint 只剩 oauth_client/sys_user/tenant_member（ADR-0032 四值域未波及）；CHANGELOG 同步清单；gate L0-L5 exit 0",
-    "ADR-0057 落档 suite docs/adr/：两态人裁实录 + 旧三套映射病谱（shared 灌库 initech=3 / nextjs 1/2 制 / aspnetcore-django 1/2 制 / springboot-rails-laravel-fastapi 读恒 active quirk / ktor-go 面外）",
-    "Task 10 收官面：saas_test + saas_dev 重浇两态正典（探针 acme=1/globex=1/initech=0 双库实证）；CT live CONTRACT_TARGETS=springboot,nextjs 15/15 含 I63 全绿；react 全门绿",
-    "终审 fable QUALITY PASS + SPEC PASS，零 Critical/Important；Minor×2 deferred（I63 pageSize=100 首屏窗口假红候选→CT 仓账；plan 勾选已补）"
+    "2026-12-28 人裁 B 案落地：语言副本行退役混排进 seeds/，改住独立 seeds-i18n/（7 表：acme-tw/en/ja/de/es 租户+alice-<sfx> 账号+应用/菜单/授权全量复制+独立 manifest）；seeds/ 保持 base 口径（护栏/CI/CT 零触碰）",
+    "seed-db.mjs：shouldIncludeI18n（库段 *_test→false/dev·prod→true，无库名段 fail-fast）+ mergeI18nRows + loadI18nSeedSet（62eec23 修复：manifest.json 溯源件放行+导出+dir 可注入，TDD 红先绿后，dev 灌库实付）；语言租户订阅 lab-management-<sfx> 应用",
+    "2026-12-28 人裁 erp/crm 剔除（cc7e9a4）：oauth_client 4→2、sys_menu 42→28（clientId 关联 14 条退）、sys_role_menu 3→2（globex 14 菜单 grant 退）、index.ts APP_IDS erp/crm 退役、manifest counts+note 同步、seeds-i18n 再生（快照 base-saas-seeds/ 先刷新，apps 20→10/menus 210→140）；nextjs 消费端钉数回放（app-switch 4→2、three-way grants 3→2）；saas_dev 已重灌验证（12 apps/168 menus/226 grants，erp/crm 全退含语言副本）；双门 exit 0",
+    "CT §3 staleness 两轮销账：10 消费仓 marker 刷 ff07347 + saas 5 仓再刷 cc7e9a4（两轮生成物均零 diff）",
+    "2026-12-28 erp/crm 剔除消费端回放全家族收官（git git grep 全仓扫 tracked 文件）：saas-react/vue/angular/CT 首批判在先，第二批 saas-nextjs eed1dfe（三集成测试+prod 灌库源 src/seeds 清退）、lab-nextjs 447b93e（menus-route 隔离桩改锚 lab-management-en）、saas-android 68243c7（AdminClientsViewModelTest 桩换真两应用）；saas-swift 随「先放放」挂账；全仓 tracked 面零 erp/crm 字面量残留（仅裁定注记）"
   ],
   "next": [
-    "prod UPDATE 待人批：UPDATE tenant SET status=0, updated_at=now() WHERE status<>1;（100.79.128.25 saas_prod，演示库外向操作单批）",
-    "vue/angular 同款回放挂账另批（本批摸底：纯两态展示无映射，零改动）"
+    "dev 灌装验证收官（2026-12-28 API 面全通）：alice-en 登录 200→/me/menus=lab-management-en 6 顶级菜单英文标题；alice-ja 同构日文；注意角色 clientId 语义=lab-management-<sfx>（base 同构），/me/menus 按 app 分组非 items 数组",
+    "镜像波在途件续作：saas react/vue（前会话 language-switcher/src/i18n/LoginPage/sso-return-url 未提交）+ lab react/vue/angular——先 git status 盘点再续",
+    "prod 加灌（saas_prod，100.79.128.25）= 外向操作单批待人批；push 归用户；suite gitlink 推进随 push 落账",
+    "前端镜像波下批：saas react/vue/angular 登录+i18n 内核镜像（nextjs 正典）——注意 react/vue 有前会话在途未提交件，apps 面已缩 4→2 需随波对齐",
+    "seed-drift-check.mjs 是否需 seeds-i18n 感知待定性"
   ],
   "open_questions": [
-    "prod UPDATE 人批；suite scripts 人批候选：phase_paths.py 补 laravel 条目（hook 自动入红失效，人批保护区不能模型改）"
+    "de/es 各 65/84 条 remark/description 残留 CJK（translator cache 缺项被 validate 放行）：补翻 cache 重生成 vs 接受（备注字段非界面主文案），待人裁",
+    "种子架构 B 案是否立 ADR（家族级灌库行为变更，现只有 CHANGELOG 记载）"
   ],
   "dont": [
-    "灌 dev 库放行 env 必须逐字 SEED_DB_ALLOW_DEV=yes；seedDatabase() 测试注入路径不过 assertDevGuard",
-    "通用 statusToSmallint 是 ADR-0032 四值域（oauth_client/sys_user/tenant_member），别与 tenantStatusToSmallint 混用",
-    "seed-db.test 跟随 DATABASE_URL：连 lab_test 必红（缺 saas 表）——别把环境错连当仓红",
-    "PG18 log_connections 是 aspects 语法，写错首启 FATAL"
+    "别把 seeds-i18n 行混回 seeds/：nextjs 种子护栏/AppSwitcher/三方对齐测试按 base 口径钉数（apps 2/sys_menu 28/sys_role_menu 2，2026-12-28 erp/crm 剔除后新口径），混回即红",
+    "seeds-i18n 只走生成器再生，禁手改（与 seeds/ 同纪律）；再生前必须先 cp seeds/*.json 刷新 _work/2026-12-27-i18n-data/base-saas-seeds/ 快照，否则产出旧数",
+    "灌 test 库不会吃到 i18n（shouldIncludeI18n 分流）——要验证语言租户必须灌 dev",
+    "PowerShell 里 `bash scripts/gen-shared.sh *> $null` 会假 GEN-FAIL（PS5.1 stderr 包装砸 $?）——判 $LASTEXITCODE"
   ],
-  "last_gate_passed_at": "2026-12-05 (L0-L5 全绿)",
+  "last_gate_passed_at": "2026-12-28 (L0-L5 全绿 ×2)",
   "active_branch": "master",
-  "last_session_summary": "两态批 T1 shared 0bdc4b7 + ADR-0057 + 双库重浇收官；prod UPDATE 待批"
+  "last_session_summary": "i18n B 案 + erp/crm 剔除双收官；saas_dev 重灌 12 apps 全绿；dev UI 链/prod 加灌/镜像波挂账",
+  "note_2026_12_28_gate_close": "2026-12-28 收工门 --all exit 2 全 13 仓定性清偿完毕；python=Python310 无工具链→门需 PATH 前置 anaconda3（django/textrpg 实付回绿）"
 }
